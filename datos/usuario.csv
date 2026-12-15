@@ -1,30 +1,30 @@
 id,username,nombre,rol,activo,productor_id,creado_en
-1,admin,Administrador AASP (ficticio),administrador,True,,2026-12-15 03:25:18.848856
-2,tecnico1,Ana Coila – técnica (ficticia),tecnico,True,,2026-12-15 03:25:18.848856
-3,tecnico2,Rubén Mamani – técnico (ficticio),tecnico,True,,2026-12-15 03:25:18.848856
-4,directivo,Presidencia AASP (ficticia),directivo,True,,2026-12-15 03:25:18.848856
-5,sistemas,Responsable del sistema (ficticio),sistemas,True,,2026-12-15 03:25:18.848856
-6,productor01,Rosa Huanca Pari (ficticio),productor,True,1,2026-12-15 03:25:18.848856
-7,productor02,Juan Huanca Flores (ficticio),productor,True,2,2026-12-15 03:25:18.848856
-8,productor03,Marcelina Larico Coaquira (ficticio),productor,True,3,2026-12-15 03:25:18.848856
-9,productor04,Teófilo Machaca Flores (ficticio),productor,True,4,2026-12-15 03:25:18.848856
-10,productor05,Lucía Quispe Condori (ficticio),productor,True,5,2026-12-15 03:25:18.848856
-11,productor06,Fermín Huanca Calla (ficticio),productor,True,6,2026-12-15 03:25:18.848856
-12,productor07,Eusebia Huanca Machaca (ficticio),productor,True,7,2026-12-15 03:25:18.848856
-13,productor08,Hilario Quispe Coaquira (ficticio),productor,True,8,2026-12-15 03:25:18.848856
-14,productor09,Nilda Pari Ccama (ficticio),productor,True,9,2026-12-15 03:25:18.848856
-15,productor10,Saturnino Cutipa Ticona (ficticio),productor,True,10,2026-12-15 03:25:18.848856
-16,productor11,Gregoria Yupanqui Yupanqui (ficticio),productor,True,11,2026-12-15 03:25:18.848856
-17,productor12,Valentín Cutipa Condori (ficticio),productor,True,12,2026-12-15 03:25:18.848856
-18,productor13,Felícitas Pari Condori (ficticio),productor,True,13,2026-12-15 03:25:18.848856
-19,productor14,Cirilo Calla Calla (ficticio),productor,True,14,2026-12-15 03:25:18.848856
-20,productor15,Agripina Machaca Choque (ficticio),productor,True,15,2026-12-15 03:25:18.848856
-21,productor16,Leoncio Calla Quispe (ficticio),productor,True,16,2026-12-15 03:25:18.848856
-22,productor17,Paulina Yupanqui Yupanqui (ficticio),productor,True,17,2026-12-15 03:25:18.848856
-23,productor18,Toribio Machaca Larico (ficticio),productor,True,18,2026-12-15 03:25:18.848856
-24,productor19,Benita Condori Cutipa (ficticio),productor,True,19,2026-12-15 03:25:18.848856
-25,productor20,Celestino Coaquira Huanca (ficticio),productor,True,20,2026-12-15 03:25:18.848856
-26,productor21,Dominga Larico Coaquira (ficticio),productor,True,21,2026-12-15 03:25:18.848856
-27,productor22,Rufino Cutipa Ticona (ficticio),productor,True,22,2026-12-15 03:25:18.848856
-28,productor23,Justina Larico Coaquira (ficticio),productor,True,23,2026-12-15 03:25:18.848856
-29,productor24,Anselmo Quispe Flores (ficticio),productor,True,24,2026-12-15 03:25:18.848856
+1,admin,Administrador AASP (ficticio),administrador,True,,2026-12-14 22:59:02.965355
+2,tecnico1,Ana Coila – técnica (ficticia),tecnico,True,,2026-12-14 22:59:02.965355
+3,tecnico2,Rubén Mamani – técnico (ficticio),tecnico,True,,2026-12-14 22:59:02.965355
+4,directivo,Presidencia AASP (ficticia),directivo,True,,2026-12-14 22:59:02.965355
+5,sistemas,Responsable del sistema (ficticio),sistemas,True,,2026-12-14 22:59:02.965355
+6,productor01,Rosa Huanca Pari (ficticio),productor,True,1,2026-12-14 22:59:02.965355
+7,productor02,Juan Huanca Flores (ficticio),productor,True,2,2026-12-14 22:59:02.965355
+8,productor03,Marcelina Larico Coaquira (ficticio),productor,True,3,2026-12-14 22:59:02.965355
+9,productor04,Teófilo Machaca Flores (ficticio),productor,True,4,2026-12-14 22:59:02.965355
+10,productor05,Lucía Quispe Condori (ficticio),productor,True,5,2026-12-14 22:59:02.965355
+11,productor06,Fermín Huanca Calla (ficticio),productor,True,6,2026-12-14 22:59:02.965355
+12,productor07,Eusebia Huanca Machaca (ficticio),productor,True,7,2026-12-14 22:59:02.965355
+13,productor08,Hilario Quispe Coaquira (ficticio),productor,True,8,2026-12-14 22:59:02.965355
+14,productor09,Nilda Pari Ccama (ficticio),productor,True,9,2026-12-14 22:59:02.965355
+15,productor10,Saturnino Cutipa Ticona (ficticio),productor,True,10,2026-12-14 22:59:02.965355
+16,productor11,Gregoria Yupanqui Yupanqui (ficticio),productor,True,11,2026-12-14 22:59:02.965355
+17,productor12,Valentín Cutipa Condori (ficticio),productor,True,12,2026-12-14 22:59:02.965355
+18,productor13,Felícitas Pari Condori (ficticio),productor,True,13,2026-12-14 22:59:02.965355
+19,productor14,Cirilo Calla Calla (ficticio),productor,True,14,2026-12-14 22:59:02.965355
+20,productor15,Agripina Machaca Choque (ficticio),productor,True,15,2026-12-14 22:59:02.965355
+21,productor16,Leoncio Calla Quispe (ficticio),productor,True,16,2026-12-14 22:59:02.965355
+22,productor17,Paulina Yupanqui Yupanqui (ficticio),productor,True,17,2026-12-14 22:59:02.965355
+23,productor18,Toribio Machaca Larico (ficticio),productor,True,18,2026-12-14 22:59:02.965355
+24,productor19,Benita Condori Cutipa (ficticio),productor,True,19,2026-12-14 22:59:02.965355
+25,productor20,Celestino Coaquira Huanca (ficticio),productor,True,20,2026-12-14 22:59:02.965355
+26,productor21,Dominga Larico Coaquira (ficticio),productor,True,21,2026-12-14 22:59:02.965355
+27,productor22,Rufino Cutipa Ticona (ficticio),productor,True,22,2026-12-14 22:59:02.965355
+28,productor23,Justina Larico Coaquira (ficticio),productor,True,23,2026-12-14 22:59:02.965355
+29,productor24,Anselmo Quispe Flores (ficticio),productor,True,24,2026-12-14 22:59:02.965355
