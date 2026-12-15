@@ -1,0 +1,15 @@
+# Base de datos PostgreSQL para desarrollo local de SIGPA.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: sigpa
+      POSTGRES_PASSWORD: sigpa
+      POSTGRES_DB: sigpa
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./docs/crear_bd_pruebas.sql:/docker-entrypoint-initdb.d/01_pruebas.sql:ro
+      - sigpa_datos:/var/lib/postgresql/data
+volumes:
+  sigpa_datos:

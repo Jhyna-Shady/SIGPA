@@ -1,0 +1,2 @@
+id,usuario_id,username,accion,entidad,entidad_id,resultado,detalle,fecha
+1,1,admin,datos.generar,,,ok,"{'semilla': 2026, 'productores': 24, 'usuarios': 29, 'alpacas': 640, 'alpacas_activas': 377, 'eventos_sanitarios': 2260, 'empadres': 733, 'nacimientos': 393, 'esquilas': 917}",2026-12-15 03:25:18.848856

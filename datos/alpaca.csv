@@ -1,0 +1,641 @@
+id,codigo,sexo,raza,color,fecha_nacimiento,fecha_estimada,peso_kg,grupo,productor_id,madre_id,padre_id,estado,fecha_baja,motivo_baja,creado_por,creado_en
+1,AASP-0001,M,Suri,manchado,2013-07-20,False,64.8,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+2,AASP-0002,H,Huacaya,blanco,2015-07-27,False,60.7,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+3,AASP-0003,H,Suri,manchado,2020-07-06,False,61.6,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+6,AASP-0006,H,Huacaya,vicuña,2018-06-12,False,63.1,A,1,,,activa,,,1,2026-12-15 03:25:18.848856
+7,AASP-0007,M,Huacaya,blanco,2016-07-21,False,67.3,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+8,AASP-0008,H,Suri,vicuña,2015-01-20,False,72.4,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+9,AASP-0009,H,Huacaya,blanco,2017-08-12,False,60.2,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+11,AASP-0011,H,Huacaya,vicuña,2016-07-07,False,73.3,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+12,AASP-0012,H,Suri,manchado,2014-06-22,True,52.3,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+14,AASP-0014,H,Huacaya,blanco,2014-03-11,True,57.5,A,1,,,activa,,,1,2026-12-15 03:25:18.848856
+15,AASP-0015,H,Huacaya,café,2018-05-04,False,72.7,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+16,AASP-0016,M,Huacaya,blanco,2019-05-31,False,62.0,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+19,AASP-0019,H,Suri,blanco,2020-08-11,False,53.9,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+20,AASP-0020,H,Huacaya,gris,2015-02-01,False,58.3,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+21,AASP-0021,H,Huacaya,gris,2015-12-16,True,62.0,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+22,AASP-0022,H,Huacaya,blanco,2018-11-20,False,54.2,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+23,AASP-0023,M,Huacaya,manchado,2020-03-29,False,70.9,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+24,AASP-0024,M,Huacaya,negro,2016-12-12,False,63.5,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+25,AASP-0025,H,Huacaya,LF,2021-01-11,False,63.2,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+26,AASP-0026,H,Huacaya,gris,2015-12-17,True,68.5,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+27,AASP-0027,H,Huacaya,café,2014-03-12,False,73.2,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+28,AASP-0028,H,Huacaya,café,2013-09-15,True,,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+30,AASP-0030,H,Huacaya,blanco,2018-02-11,False,56.5,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+31,AASP-0031,H,Suri,blanco,2017-10-12,False,71.3,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+32,AASP-0032,H,Huacaya,gris,2016-12-30,False,55.6,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+33,AASP-0033,H,Huacaya,gris,2014-05-17,True,62.6,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+34,AASP-0034,H,Huacaya,blanco,2013-08-18,True,49.0,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+35,AASP-0035,H,Huacaya,gris,2020-05-10,False,57.6,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+37,AASP-0037,M,Huacaya,blanco,2014-08-28,True,55.1,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+38,AASP-0038,H,Huacaya,blanco,2020-01-12,False,65.6,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+39,AASP-0039,H,Huacaya,negro,2018-11-02,False,70.7,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+41,AASP-0041,M,Huacaya,café,2015-08-11,True,57.7,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+43,AASP-0043,H,Suri,manchado,2013-01-22,False,65.3,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+44,AASP-0044,H,Huacaya,blanco,2019-02-18,False,50.7,A,1,,,activa,,,1,2026-12-15 03:25:18.848856
+45,AASP-0045,H,Huacaya,blanco,2020-10-20,False,58.3,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+47,AASP-0047,H,Huacaya,café,2016-04-14,False,74.3,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+49,AASP-0049,M,Huacaya,manchado,2013-05-01,True,,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+50,AASP-0050,H,Huacaya,blanco,2020-11-25,False,49.7,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+51,AASP-0051,H,Huacaya,LF,2014-09-24,True,61.1,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+52,AASP-0052,H,Huacaya,blanco,2019-12-03,False,72.6,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+53,AASP-0053,H,Huacaya,vicuña,2015-10-09,False,49.9,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+54,AASP-0054,M,Huacaya,LF,2016-07-02,False,59.7,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+58,AASP-0058,H,Huacaya,manchado,2017-12-26,False,54.3,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+59,AASP-0059,H,Huacaya,vicuña,2014-05-20,False,62.8,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+63,AASP-0063,H,Huacaya,blanco,2013-06-03,False,56.8,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+66,AASP-0066,H,Huacaya,manchado,2017-09-05,False,48.8,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+67,AASP-0067,H,Huacaya,LF,2019-03-04,False,72.6,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+68,AASP-0068,H,Huacaya,café,2016-07-25,False,56.8,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+69,AASP-0069,H,Huacaya,vicuña,2018-07-01,False,54.9,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+70,AASP-0070,H,Huacaya,gris,2016-01-26,False,63.7,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+71,AASP-0071,M,Huacaya,manchado,2021-02-21,False,68.7,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+73,AASP-0073,H,Huacaya,blanco,2016-10-23,False,71.3,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+75,AASP-0075,H,Huacaya,manchado,2015-09-14,False,53.7,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+76,AASP-0076,M,Huacaya,manchado,2021-01-13,False,71.1,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+77,AASP-0077,M,Huacaya,manchado,2017-05-25,False,64.4,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+78,AASP-0078,M,Huacaya,blanco,2014-06-22,False,55.6,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+79,AASP-0079,M,Huacaya,manchado,2015-01-04,False,52.5,A,1,,,activa,,,1,2026-12-15 03:25:18.848856
+80,AASP-0080,M,Huacaya,vicuña,2020-08-16,False,73.9,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+81,AASP-0081,H,Suri,blanco,2017-01-31,False,68.2,A,3,,,activa,,,1,2026-12-15 03:25:18.848856
+82,AASP-0082,M,Huacaya,blanco,2014-08-20,True,57.5,A,5,,,activa,,,1,2026-12-15 03:25:18.848856
+84,AASP-0084,M,Huacaya,vicuña,2014-12-01,True,74.8,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+85,AASP-0085,M,Suri,LF,2018-02-25,False,65.0,A,8,,,activa,,,1,2026-12-15 03:25:18.848856
+87,AASP-0087,H,Huacaya,blanco,2013-11-19,True,59.7,A,7,,,activa,,,1,2026-12-15 03:25:18.848856
+89,AASP-0089,M,Huacaya,blanco,2016-12-21,False,51.9,A,4,,,activa,,,1,2026-12-15 03:25:18.848856
+90,AASP-0090,M,Huacaya,blanco,2018-02-11,False,66.1,A,6,,,activa,,,1,2026-12-15 03:25:18.848856
+91,AASP-0091,M,Huacaya,vicuña,2020-08-25,False,70.3,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+92,AASP-0092,M,Huacaya,blanco,2016-04-30,False,72.9,A,2,,,activa,,,1,2026-12-15 03:25:18.848856
+95,AASP-0095,M,Huacaya,manchado,2013-10-19,True,72.4,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+96,AASP-0096,H,Huacaya,vicuña,2018-04-13,False,58.8,B,14,,,activa,,,1,2026-12-15 03:25:18.848856
+97,AASP-0097,H,Huacaya,blanco,2018-06-26,False,68.8,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+98,AASP-0098,H,Huacaya,vicuña,2018-06-01,False,58.4,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+99,AASP-0099,H,Huacaya,manchado,2014-07-29,True,71.3,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+100,AASP-0100,H,Huacaya,manchado,2018-10-31,False,57.9,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+102,AASP-0102,H,Huacaya,blanco,2013-01-24,True,62.2,B,14,,,activa,,,1,2026-12-15 03:25:18.848856
+107,AASP-0107,H,Huacaya,vicuña,2019-12-06,False,49.9,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+109,AASP-0109,H,Huacaya,LF,2017-05-29,False,,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+111,AASP-0111,H,Huacaya,vicuña,2020-03-31,False,57.3,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+112,AASP-0112,M,Suri,LF,2019-05-11,False,60.8,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+113,AASP-0113,H,Huacaya,manchado,2016-08-13,False,48.0,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+114,AASP-0114,H,Huacaya,gris,2020-10-29,False,57.1,B,14,,,activa,,,1,2026-12-15 03:25:18.848856
+115,AASP-0115,H,Huacaya,café,2020-08-24,False,58.2,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+117,AASP-0117,H,Huacaya,blanco,2014-12-20,True,73.4,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+118,AASP-0118,H,Huacaya,manchado,2014-06-05,True,54.8,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+119,AASP-0119,H,Huacaya,blanco,2014-09-09,True,54.1,B,14,,,activa,,,1,2026-12-15 03:25:18.848856
+120,AASP-0120,H,Huacaya,café,2013-10-07,True,73.4,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+124,AASP-0124,M,Suri,café,2019-01-14,False,72.9,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+125,AASP-0125,H,Huacaya,LF,2016-05-22,False,70.9,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+128,AASP-0128,M,Huacaya,negro,2019-11-22,False,62.2,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+129,AASP-0129,H,Huacaya,negro,2017-10-25,False,69.6,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+130,AASP-0130,H,Huacaya,LF,2013-04-30,True,60.8,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+131,AASP-0131,H,Huacaya,manchado,2015-02-16,True,53.9,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+132,AASP-0132,H,Huacaya,blanco,2016-11-22,False,56.7,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+135,AASP-0135,H,Huacaya,blanco,2017-12-22,False,62.9,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+136,AASP-0136,M,Huacaya,vicuña,2014-06-21,True,59.9,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+138,AASP-0138,H,Huacaya,gris,2019-02-11,False,73.7,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+139,AASP-0139,M,Huacaya,café,2019-10-04,False,69.6,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+140,AASP-0140,H,Suri,blanco,2017-02-03,False,65.1,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+142,AASP-0142,H,Huacaya,café,2015-11-03,False,67.9,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+143,AASP-0143,H,Huacaya,blanco,2021-03-01,False,62.0,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+145,AASP-0145,M,Huacaya,negro,2020-02-26,False,59.5,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+146,AASP-0146,H,Huacaya,negro,2020-07-30,False,74.8,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+148,AASP-0148,M,Huacaya,gris,2018-05-20,False,64.3,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+149,AASP-0149,H,Huacaya,blanco,2019-02-10,False,59.7,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+150,AASP-0150,H,Huacaya,LF,2020-12-16,False,50.1,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+151,AASP-0151,H,Suri,manchado,2017-02-12,False,66.2,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+152,AASP-0152,H,Suri,LF,2014-03-19,True,72.5,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+153,AASP-0153,M,Huacaya,blanco,2021-03-30,False,74.2,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+154,AASP-0154,M,Huacaya,negro,2016-03-21,False,70.5,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+155,AASP-0155,H,Huacaya,blanco,2013-07-29,True,62.5,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+157,AASP-0157,H,Huacaya,gris,2014-01-23,True,60.5,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+158,AASP-0158,H,Huacaya,café,2014-10-15,True,60.6,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+159,AASP-0159,H,Suri,blanco,2013-11-02,True,55.5,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+160,AASP-0160,H,Huacaya,manchado,2015-11-16,False,50.0,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+162,AASP-0162,H,Huacaya,vicuña,2017-05-18,False,53.1,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+163,AASP-0163,M,Huacaya,blanco,2018-04-25,False,55.7,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+167,AASP-0167,M,Huacaya,blanco,2016-04-07,False,65.7,B,9,,,activa,,,1,2026-12-15 03:25:18.848856
+168,AASP-0168,H,Huacaya,negro,2016-07-14,False,61.5,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+171,AASP-0171,H,Huacaya,manchado,2015-11-07,True,71.2,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+172,AASP-0172,H,Huacaya,blanco,2013-03-27,False,,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+173,AASP-0173,M,Huacaya,negro,2018-04-22,False,55.1,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+174,AASP-0174,H,Huacaya,LF,2020-03-28,False,66.5,B,10,,,activa,,,1,2026-12-15 03:25:18.848856
+175,AASP-0175,H,Huacaya,blanco,2018-12-01,False,69.7,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+177,AASP-0177,M,Huacaya,blanco,2019-03-29,False,70.9,B,12,,,activa,,,1,2026-12-15 03:25:18.848856
+179,AASP-0179,M,Huacaya,LF,2016-09-16,False,53.0,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+180,AASP-0180,H,Huacaya,café,2021-02-04,False,60.6,B,16,,,activa,,,1,2026-12-15 03:25:18.848856
+181,AASP-0181,H,Suri,café,2016-01-28,False,65.0,B,13,,,activa,,,1,2026-12-15 03:25:18.848856
+182,AASP-0182,M,Huacaya,blanco,2018-03-18,False,72.0,B,15,,,activa,,,1,2026-12-15 03:25:18.848856
+183,AASP-0183,M,Huacaya,café,2017-09-12,False,49.5,B,11,,,activa,,,1,2026-12-15 03:25:18.848856
+186,AASP-0186,M,Huacaya,café,2014-06-12,True,74.0,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+189,AASP-0189,H,Huacaya,blanco,2013-03-14,True,68.3,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+193,AASP-0193,H,Huacaya,café,2013-06-09,True,73.6,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+194,AASP-0194,H,Huacaya,blanco,2015-03-18,False,57.1,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+195,AASP-0195,H,Huacaya,blanco,2019-08-21,False,75.0,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+196,AASP-0196,H,Huacaya,blanco,2018-09-25,False,71.3,C,24,,,activa,,,1,2026-12-15 03:25:18.848856
+197,AASP-0197,H,Huacaya,blanco,2016-10-21,False,64.7,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+198,AASP-0198,H,Huacaya,LF,2018-09-14,False,49.7,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+199,AASP-0199,M,Suri,manchado,2020-09-03,False,57.9,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+200,AASP-0200,H,Suri,blanco,2019-07-20,False,74.6,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+201,AASP-0201,H,Huacaya,negro,2018-04-13,False,72.4,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+203,AASP-0203,M,Huacaya,LF,2016-07-20,False,67.6,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+204,AASP-0204,H,Suri,blanco,2018-02-08,False,54.1,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+205,AASP-0205,H,Huacaya,blanco,2014-09-13,False,71.2,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+207,AASP-0207,H,Huacaya,blanco,2016-04-19,False,73.5,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+208,AASP-0208,M,Huacaya,negro,2020-08-28,False,,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+209,AASP-0209,M,Huacaya,manchado,2020-04-05,False,63.0,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+210,AASP-0210,H,Huacaya,manchado,2016-07-05,False,50.8,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+211,AASP-0211,M,Huacaya,blanco,2014-08-10,True,68.1,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+212,AASP-0212,M,Huacaya,blanco,2018-04-12,False,58.7,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+213,AASP-0213,H,Huacaya,gris,2014-07-01,False,53.1,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+214,AASP-0214,H,Huacaya,blanco,2018-02-11,False,62.7,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+215,AASP-0215,H,Huacaya,LF,2016-10-01,False,56.0,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+216,AASP-0216,M,Huacaya,LF,2016-08-06,False,68.1,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+217,AASP-0217,H,Suri,blanco,2020-11-20,False,71.7,C,24,,,activa,,,1,2026-12-15 03:25:18.848856
+218,AASP-0218,M,Huacaya,vicuña,2021-02-16,False,65.4,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+219,AASP-0219,M,Huacaya,negro,2016-01-12,False,57.1,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+220,AASP-0220,H,Huacaya,manchado,2019-03-29,False,,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+222,AASP-0222,H,Huacaya,negro,2013-01-08,False,,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+223,AASP-0223,H,Suri,café,2018-12-19,False,69.8,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+225,AASP-0225,M,Huacaya,negro,2013-09-27,False,72.4,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+226,AASP-0226,H,Huacaya,manchado,2015-06-05,False,53.5,C,24,,,activa,,,1,2026-12-15 03:25:18.848856
+227,AASP-0227,H,Huacaya,blanco,2013-07-08,True,55.7,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+231,AASP-0231,H,Huacaya,blanco,2019-11-17,False,57.2,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+232,AASP-0232,H,Suri,blanco,2017-02-02,False,49.3,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+233,AASP-0233,H,Huacaya,manchado,2015-06-21,True,66.2,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+234,AASP-0234,H,Huacaya,blanco,2018-06-07,False,72.9,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+235,AASP-0235,H,Huacaya,café,2016-03-18,False,49.2,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+237,AASP-0237,H,Suri,vicuña,2020-08-08,False,61.6,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+238,AASP-0238,H,Huacaya,manchado,2017-08-03,False,63.2,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+242,AASP-0242,H,Huacaya,gris,2013-12-25,False,64.7,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+243,AASP-0243,H,Huacaya,blanco,2018-08-03,False,67.8,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+244,AASP-0244,H,Huacaya,vicuña,2015-12-28,False,73.2,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+245,AASP-0245,H,Huacaya,blanco,2014-11-10,True,59.9,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+246,AASP-0246,H,Huacaya,LF,2014-01-11,False,55.8,C,24,,,activa,,,1,2026-12-15 03:25:18.848856
+247,AASP-0247,H,Suri,gris,2019-10-11,False,65.3,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+249,AASP-0249,H,Huacaya,blanco,2018-09-21,False,52.5,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+250,AASP-0250,H,Suri,blanco,2015-02-12,True,68.1,C,24,,,activa,,,1,2026-12-15 03:25:18.848856
+251,AASP-0251,H,Huacaya,blanco,2020-06-16,False,68.7,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+252,AASP-0252,H,Huacaya,café,2015-01-12,True,56.7,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+253,AASP-0253,H,Huacaya,LF,2018-06-20,False,52.1,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+254,AASP-0254,H,Huacaya,blanco,2021-01-25,False,49.9,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+255,AASP-0255,H,Huacaya,gris,2016-03-21,False,70.6,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+256,AASP-0256,H,Huacaya,café,2013-07-08,False,72.4,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+257,AASP-0257,M,Huacaya,LF,2014-04-02,True,59.6,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+258,AASP-0258,M,Huacaya,LF,2013-04-30,False,72.4,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+260,AASP-0260,H,Huacaya,negro,2019-06-16,False,73.5,C,21,,,activa,,,1,2026-12-15 03:25:18.848856
+261,AASP-0261,H,Huacaya,negro,2013-09-22,False,66.1,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+262,AASP-0262,M,Huacaya,negro,2013-07-23,True,49.1,C,19,,,activa,,,1,2026-12-15 03:25:18.848856
+267,AASP-0267,M,Huacaya,gris,2018-08-16,False,62.1,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+268,AASP-0268,M,Huacaya,blanco,2014-07-19,False,68.9,C,18,,,activa,,,1,2026-12-15 03:25:18.848856
+269,AASP-0269,M,Huacaya,café,2017-09-23,False,,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+270,AASP-0270,H,Huacaya,negro,2015-06-06,True,55.7,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+271,AASP-0271,H,Huacaya,blanco,2020-03-27,False,65.7,C,20,,,activa,,,1,2026-12-15 03:25:18.848856
+272,AASP-0272,H,Suri,blanco,2019-11-12,False,54.0,C,17,,,activa,,,1,2026-12-15 03:25:18.848856
+273,AASP-0273,H,Huacaya,gris,2018-03-01,False,72.0,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+274,AASP-0274,H,Huacaya,café,2013-10-24,False,55.3,C,23,,,activa,,,1,2026-12-15 03:25:18.848856
+275,AASP-0275,M,Huacaya,café,2015-08-03,True,59.5,C,22,,,activa,,,1,2026-12-15 03:25:18.848856
+4,AASP-0004,M,Huacaya,café,2017-07-05,False,48.3,A,3,,,baja,2025-09-14,Venta,1,2026-12-15 03:25:18.848856
+5,AASP-0005,H,Suri,manchado,2019-09-13,False,57.7,A,4,,,baja,2026-03-22,Saca por edad,1,2026-12-15 03:25:18.848856
+10,AASP-0010,H,Huacaya,blanco,2015-03-26,False,66.0,A,6,,,baja,2022-07-10,Venta,1,2026-12-15 03:25:18.848856
+13,AASP-0013,M,Huacaya,gris,2019-07-29,False,52.0,A,4,,,baja,2022-10-07,Saca por edad,1,2026-12-15 03:25:18.848856
+17,AASP-0017,H,Huacaya,blanco,2018-02-23,False,48.9,A,3,,,baja,2026-06-17,Venta,1,2026-12-15 03:25:18.848856
+18,AASP-0018,H,Suri,blanco,2019-02-10,False,68.4,A,4,,,baja,2024-09-08,Venta,1,2026-12-15 03:25:18.848856
+29,AASP-0029,H,Huacaya,manchado,2016-06-23,False,73.3,A,6,,,baja,2022-04-25,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+36,AASP-0036,H,Huacaya,blanco,2017-09-21,False,48.8,A,7,,,baja,2024-06-01,Saca por edad,1,2026-12-15 03:25:18.848856
+40,AASP-0040,H,Huacaya,blanco,2015-06-28,False,58.8,A,6,,,baja,2024-07-03,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+42,AASP-0042,H,Suri,café,2018-04-26,False,65.0,A,3,,,baja,2026-11-18,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+46,AASP-0046,M,Huacaya,gris,2014-03-06,True,49.1,A,4,,,baja,2024-10-28,Saca por edad,1,2026-12-15 03:25:18.848856
+48,AASP-0048,M,Huacaya,vicuña,2020-01-24,False,57.6,A,3,,,baja,2025-08-06,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+55,AASP-0055,H,Huacaya,vicuña,2021-02-12,False,52.8,A,8,,,baja,2023-05-07,Venta,1,2026-12-15 03:25:18.848856
+56,AASP-0056,H,Suri,negro,2020-09-23,False,69.7,A,7,,,baja,2025-09-10,Saca por edad,1,2026-12-15 03:25:18.848856
+57,AASP-0057,H,Huacaya,blanco,2017-12-15,False,56.9,A,2,,,baja,2023-02-28,Saca por edad,1,2026-12-15 03:25:18.848856
+60,AASP-0060,H,Huacaya,vicuña,2016-10-11,False,70.9,A,4,,,baja,2026-08-30,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+61,AASP-0061,H,Huacaya,gris,2020-04-09,False,48.3,A,5,,,baja,2022-01-05,Saca por edad,1,2026-12-15 03:25:18.848856
+62,AASP-0062,H,Huacaya,gris,2019-06-30,False,69.7,A,8,,,baja,2022-07-16,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+64,AASP-0064,M,Huacaya,negro,2018-10-11,False,66.7,A,1,,,baja,2026-04-16,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+65,AASP-0065,M,Huacaya,LF,2014-10-01,False,66.2,A,5,,,baja,2022-02-22,Venta,1,2026-12-15 03:25:18.848856
+72,AASP-0072,M,Huacaya,manchado,2019-11-30,False,64.1,A,8,,,baja,2023-02-18,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+74,AASP-0074,M,Huacaya,gris,2018-12-03,False,73.0,A,4,,,baja,2022-07-22,Saca por edad,1,2026-12-15 03:25:18.848856
+83,AASP-0083,H,Huacaya,LF,2013-04-26,False,65.9,A,4,,,baja,2023-06-06,Venta,1,2026-12-15 03:25:18.848856
+86,AASP-0086,M,Huacaya,blanco,2019-04-09,False,53.7,A,4,,,baja,2022-11-24,Venta,1,2026-12-15 03:25:18.848856
+88,AASP-0088,H,Huacaya,café,2014-08-17,True,48.3,A,8,,,baja,2022-09-15,Saca por edad,1,2026-12-15 03:25:18.848856
+93,AASP-0093,H,Huacaya,vicuña,2020-03-28,False,62.6,B,11,,,baja,2025-02-13,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+94,AASP-0094,M,Huacaya,gris,2014-07-05,True,54.9,B,9,,,baja,2022-03-31,Venta,1,2026-12-15 03:25:18.848856
+101,AASP-0101,H,Huacaya,gris,2019-03-22,False,69.6,B,15,,,baja,2024-05-09,Venta,1,2026-12-15 03:25:18.848856
+103,AASP-0103,H,Suri,blanco,2014-11-18,True,69.7,B,10,,,baja,2022-10-09,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+104,AASP-0104,M,Huacaya,negro,2019-03-02,False,74.4,B,16,,,baja,2026-04-21,Saca por edad,1,2026-12-15 03:25:18.848856
+105,AASP-0105,M,Huacaya,blanco,2018-10-13,False,72.4,B,12,,,baja,2026-03-18,Venta,1,2026-12-15 03:25:18.848856
+106,AASP-0106,H,Huacaya,blanco,2018-05-27,False,49.8,B,12,,,baja,2024-08-11,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+108,AASP-0108,H,Huacaya,LF,2018-10-18,False,49.4,B,14,,,baja,2022-08-30,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+110,AASP-0110,H,Huacaya,blanco,2014-01-02,True,53.4,B,14,,,baja,2023-11-03,Saca por edad,1,2026-12-15 03:25:18.848856
+116,AASP-0116,M,Huacaya,blanco,2019-09-02,False,62.3,B,9,,,baja,2025-05-12,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+121,AASP-0121,H,Huacaya,café,2019-12-23,False,70.1,B,10,,,baja,2023-09-17,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+122,AASP-0122,H,Huacaya,café,2013-05-06,False,58.9,B,14,,,baja,2022-06-16,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+123,AASP-0123,H,Huacaya,blanco,2014-02-20,False,58.7,B,13,,,baja,2025-06-30,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+126,AASP-0126,H,Huacaya,blanco,2017-03-17,False,67.9,B,14,,,baja,2024-02-21,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+127,AASP-0127,H,Huacaya,manchado,2017-08-23,False,73.6,B,13,,,baja,2024-04-15,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+133,AASP-0133,H,Huacaya,blanco,2013-09-29,True,65.4,B,12,,,baja,2025-02-16,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+134,AASP-0134,M,Suri,negro,2019-03-22,False,51.4,B,14,,,baja,2024-07-13,Venta,1,2026-12-15 03:25:18.848856
+137,AASP-0137,H,Huacaya,blanco,2016-12-10,False,59.6,B,10,,,baja,2026-05-09,Venta,1,2026-12-15 03:25:18.848856
+141,AASP-0141,H,Suri,café,2019-11-24,False,70.3,B,11,,,baja,2022-03-28,Venta,1,2026-12-15 03:25:18.848856
+144,AASP-0144,H,Huacaya,LF,2019-10-20,False,57.1,B,14,,,baja,2024-01-25,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+147,AASP-0147,H,Huacaya,blanco,2019-05-22,False,58.4,B,14,,,baja,2024-10-08,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+156,AASP-0156,H,Huacaya,gris,2013-10-08,False,65.2,B,9,,,baja,2026-04-07,Venta,1,2026-12-15 03:25:18.848856
+161,AASP-0161,H,Huacaya,blanco,2016-11-25,False,53.2,B,13,,,baja,2024-05-25,Saca por edad,1,2026-12-15 03:25:18.848856
+164,AASP-0164,M,Huacaya,LF,2016-11-14,False,60.8,B,9,,,baja,2024-11-24,Venta,1,2026-12-15 03:25:18.848856
+165,AASP-0165,M,Huacaya,gris,2014-09-14,False,67.3,B,12,,,baja,2024-04-13,Venta,1,2026-12-15 03:25:18.848856
+166,AASP-0166,H,Suri,gris,2015-11-25,True,56.1,B,9,,,baja,2022-08-24,Venta,1,2026-12-15 03:25:18.848856
+169,AASP-0169,H,Huacaya,LF,2019-01-24,False,,B,16,,,baja,2023-02-19,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+170,AASP-0170,M,Huacaya,blanco,2018-06-25,False,57.2,B,14,,,baja,2025-01-07,Saca por edad,1,2026-12-15 03:25:18.848856
+176,AASP-0176,M,Huacaya,blanco,2020-11-12,False,59.6,B,15,,,baja,2023-11-27,Saca por edad,1,2026-12-15 03:25:18.848856
+178,AASP-0178,H,Huacaya,vicuña,2019-09-11,False,56.6,B,12,,,baja,2025-07-14,Venta,1,2026-12-15 03:25:18.848856
+184,AASP-0184,H,Huacaya,negro,2016-08-26,False,55.2,B,13,,,baja,2024-01-30,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+185,AASP-0185,H,Suri,café,2016-03-06,False,55.5,C,18,,,baja,2024-04-19,Venta,1,2026-12-15 03:25:18.848856
+187,AASP-0187,H,Huacaya,manchado,2019-04-08,False,,C,17,,,baja,2023-08-28,Venta,1,2026-12-15 03:25:18.848856
+188,AASP-0188,M,Huacaya,negro,2021-01-12,False,48.5,C,24,,,baja,2025-03-04,Venta,1,2026-12-15 03:25:18.848856
+190,AASP-0190,H,Huacaya,vicuña,2015-06-16,True,,C,24,,,baja,2023-05-20,Saca por edad,1,2026-12-15 03:25:18.848856
+191,AASP-0191,H,Huacaya,blanco,2018-12-08,False,74.1,C,23,,,baja,2022-06-21,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+192,AASP-0192,M,Huacaya,LF,2014-03-07,True,53.0,C,20,,,baja,2025-06-24,Venta,1,2026-12-15 03:25:18.848856
+202,AASP-0202,H,Huacaya,blanco,2015-07-31,True,70.6,C,19,,,baja,2024-04-16,Venta,1,2026-12-15 03:25:18.848856
+206,AASP-0206,H,Suri,blanco,2021-03-13,False,56.4,C,19,,,baja,2022-05-15,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+221,AASP-0221,H,Huacaya,blanco,2015-06-11,True,73.2,C,19,,,baja,2025-08-22,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+224,AASP-0224,H,Huacaya,manchado,2019-05-14,False,53.8,C,23,,,baja,2023-08-06,Venta,1,2026-12-15 03:25:18.848856
+228,AASP-0228,H,Huacaya,blanco,2016-08-24,False,68.4,C,23,,,baja,2025-03-17,Venta,1,2026-12-15 03:25:18.848856
+229,AASP-0229,H,Huacaya,blanco,2013-10-16,False,65.0,C,24,,,baja,2023-06-16,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+230,AASP-0230,H,Huacaya,gris,2021-03-18,False,55.4,C,24,,,baja,2025-10-17,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+236,AASP-0236,H,Huacaya,manchado,2013-04-20,True,51.4,C,23,,,baja,2022-06-24,Venta,1,2026-12-15 03:25:18.848856
+239,AASP-0239,H,Huacaya,blanco,2015-10-17,False,,C,24,,,baja,2022-03-27,Saca por edad,1,2026-12-15 03:25:18.848856
+240,AASP-0240,H,Huacaya,vicuña,2016-09-22,False,48.2,C,24,,,baja,2022-08-04,Saca por edad,1,2026-12-15 03:25:18.848856
+241,AASP-0241,H,Huacaya,manchado,2013-04-02,False,48.3,C,24,,,baja,2024-03-03,Muerte (causa no determinada),1,2026-12-15 03:25:18.848856
+248,AASP-0248,H,Huacaya,LF,2019-08-21,False,50.0,C,23,,,baja,2024-07-01,Venta,1,2026-12-15 03:25:18.848856
+259,AASP-0259,M,Suri,gris,2020-11-17,False,74.7,C,18,,,baja,2023-03-30,Venta,1,2026-12-15 03:25:18.848856
+263,AASP-0263,M,Huacaya,manchado,2013-09-29,False,49.6,C,22,,,baja,2022-12-02,Venta,1,2026-12-15 03:25:18.848856
+264,AASP-0264,H,Huacaya,blanco,2013-11-07,True,53.8,C,23,,,baja,2024-09-07,Venta,1,2026-12-15 03:25:18.848856
+265,AASP-0265,H,Huacaya,blanco,2017-12-27,False,56.8,C,21,,,baja,2023-02-14,Saca por edad,1,2026-12-15 03:25:18.848856
+266,AASP-0266,H,Huacaya,manchado,2018-03-06,False,,C,21,,,baja,2024-04-27,Saca por edad,1,2026-12-15 03:25:18.848856
+276,AASP-0276,H,Huacaya,café,2015-07-22,True,71.1,C,22,,,baja,2022-02-13,Venta,1,2026-12-15 03:25:18.848856
+277,AASP-0277,H,Huacaya,blanco,2023-02-11,False,8.1,A,5,2,54,activa,,,1,2026-12-15 03:25:18.848856
+278,AASP-0278,M,Suri,blanco,2023-02-14,False,8.8,A,4,5,74,baja,2024-01-30,Venta de macho joven,1,2026-12-15 03:25:18.848856
+279,AASP-0279,M,Suri,blanco,2023-01-09,False,6.8,A,6,8,65,baja,2023-12-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+280,AASP-0280,H,Huacaya,negro,2023-01-19,False,7.0,A,4,11,41,activa,,,1,2026-12-15 03:25:18.848856
+281,AASP-0281,M,Suri,blanco,2023-02-18,False,8.0,A,3,12,54,baja,2024-06-11,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+282,AASP-0282,H,Huacaya,blanco,2023-03-08,False,7.9,A,1,14,79,baja,2024-06-18,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+283,AASP-0283,H,Huacaya,blanco,2023-03-06,False,8.8,A,8,15,77,activa,,,1,2026-12-15 03:25:18.848856
+284,AASP-0284,H,Suri,café,2023-03-22,False,7.1,A,4,18,90,activa,,,1,2026-12-15 03:25:18.848856
+285,AASP-0285,H,Huacaya,café,2023-03-12,False,6.9,A,3,26,4,baja,2024-05-18,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+286,AASP-0286,M,Huacaya,LF,2023-03-09,False,7.5,A,2,28,82,baja,2024-05-20,Venta de macho joven,1,2026-12-15 03:25:18.848856
+287,AASP-0287,H,Huacaya,vicuña,2023-01-20,False,9.0,A,4,30,49,baja,2024-06-23,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+288,AASP-0288,H,Huacaya,LF,2023-03-16,False,7.5,A,6,33,79,activa,,,1,2026-12-15 03:25:18.848856
+289,AASP-0289,H,Huacaya,gris,2023-01-19,False,9.4,A,6,34,65,activa,,,1,2026-12-15 03:25:18.848856
+290,AASP-0290,H,Huacaya,manchado,2023-03-18,False,8.4,A,7,36,74,activa,,,1,2026-12-15 03:25:18.848856
+291,AASP-0291,M,Huacaya,negro,2023-02-07,False,8.8,A,4,39,7,baja,2023-12-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+292,AASP-0292,H,Huacaya,café,2023-03-14,False,9.2,A,6,40,84,activa,,,1,2026-12-15 03:25:18.848856
+293,AASP-0293,M,Suri,blanco,2023-03-15,False,9.5,A,2,43,46,baja,2024-04-03,Venta de macho joven,1,2026-12-15 03:25:18.848856
+294,AASP-0294,H,Huacaya,blanco,2023-03-16,False,8.2,A,1,44,92,activa,,,1,2026-12-15 03:25:18.848856
+295,AASP-0295,H,Huacaya,blanco,2023-02-01,False,6.8,A,2,51,90,baja,2023-03-26,Muerte de cría,1,2026-12-15 03:25:18.848856
+296,AASP-0296,H,Huacaya,blanco,2023-03-04,False,8.9,A,2,52,49,baja,2024-07-20,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+297,AASP-0297,M,Huacaya,LF,2023-01-05,False,7.4,A,3,58,49,baja,2023-11-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+298,AASP-0298,M,Huacaya,LF,2023-02-11,False,9.2,A,6,59,37,baja,2024-04-13,Venta de macho joven,1,2026-12-15 03:25:18.848856
+299,AASP-0299,H,Huacaya,blanco,2023-02-14,False,7.5,A,7,66,64,baja,2023-05-10,Muerte de cría,1,2026-12-15 03:25:18.848856
+300,AASP-0300,M,Huacaya,negro,2023-01-22,False,7.6,A,6,67,79,baja,2024-03-01,Venta de macho joven,1,2026-12-15 03:25:18.848856
+301,AASP-0301,H,Huacaya,blanco,2023-01-13,False,8.4,A,8,69,85,activa,,,1,2026-12-15 03:25:18.848856
+302,AASP-0302,H,Huacaya,gris,2023-01-25,False,6.7,A,7,70,78,activa,,,1,2026-12-15 03:25:18.848856
+303,AASP-0303,H,Huacaya,blanco,2023-03-20,False,7.9,A,3,73,82,activa,,,1,2026-12-15 03:25:18.848856
+304,AASP-0304,M,Huacaya,LF,2023-02-22,False,9.0,A,5,75,24,baja,2024-02-15,Venta de macho joven,1,2026-12-15 03:25:18.848856
+305,AASP-0305,H,Suri,vicuña,2023-03-03,False,7.6,A,3,81,74,activa,,,1,2026-12-15 03:25:18.848856
+306,AASP-0306,M,Huacaya,blanco,2023-03-03,False,9.0,A,4,83,79,activa,,,1,2026-12-15 03:25:18.848856
+307,AASP-0307,M,Huacaya,blanco,2023-02-23,False,6.8,A,7,87,24,baja,2024-03-25,Venta de macho joven,1,2026-12-15 03:25:18.848856
+308,AASP-0308,H,Huacaya,blanco,2023-01-30,False,6.6,B,14,96,154,activa,,,1,2026-12-15 03:25:18.848856
+309,AASP-0309,M,Huacaya,manchado,2023-02-04,False,9.1,B,16,97,182,baja,2024-05-13,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+310,AASP-0310,H,Huacaya,blanco,2023-01-22,False,6.7,B,9,99,167,baja,2024-05-27,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+311,AASP-0311,H,Huacaya,café,2023-02-17,False,6.8,B,12,100,163,baja,2023-03-06,Muerte de cría,1,2026-12-15 03:25:18.848856
+312,AASP-0312,H,Huacaya,negro,2023-03-08,False,7.8,B,15,101,124,activa,,,1,2026-12-15 03:25:18.848856
+313,AASP-0313,H,Huacaya,LF,2023-03-20,False,7.9,B,12,106,136,activa,,,1,2026-12-15 03:25:18.848856
+314,AASP-0314,M,Huacaya,blanco,2023-02-12,False,8.9,B,11,107,148,baja,2023-12-11,Venta de macho joven,1,2026-12-15 03:25:18.848856
+315,AASP-0315,M,Huacaya,blanco,2023-01-27,False,8.8,B,15,113,124,baja,2024-04-10,Venta de macho joven,1,2026-12-15 03:25:18.848856
+316,AASP-0316,H,Huacaya,blanco,2023-01-30,False,7.8,B,16,117,95,activa,,,1,2026-12-15 03:25:18.848856
+317,AASP-0317,H,Huacaya,blanco,2023-03-24,False,6.6,B,10,121,95,baja,2024-07-04,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+318,AASP-0318,M,Huacaya,blanco,2023-02-21,False,7.2,B,13,123,164,baja,2024-04-18,Venta de macho joven,1,2026-12-15 03:25:18.848856
+319,AASP-0319,H,Huacaya,blanco,2023-01-12,False,6.6,B,14,126,124,activa,,,1,2026-12-15 03:25:18.848856
+320,AASP-0320,H,Huacaya,blanco,2023-02-01,False,8.3,B,15,129,183,baja,2024-09-09,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+321,AASP-0321,M,Huacaya,café,2023-02-04,False,8.4,B,9,132,179,baja,2024-01-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+322,AASP-0322,H,Huacaya,manchado,2023-02-17,False,8.0,B,9,138,95,baja,2024-08-05,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+323,AASP-0323,H,Suri,café,2023-02-03,False,8.3,B,13,140,170,activa,,,1,2026-12-15 03:25:18.848856
+324,AASP-0324,H,Huacaya,LF,2023-02-02,False,7.9,B,13,142,154,baja,2024-05-01,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+325,AASP-0325,H,Huacaya,blanco,2023-03-13,False,7.9,B,14,147,165,activa,,,1,2026-12-15 03:25:18.848856
+326,AASP-0326,H,Huacaya,blanco,2023-02-05,False,8.4,B,15,149,105,activa,,,1,2026-12-15 03:25:18.848856
+327,AASP-0327,H,Suri,vicuña,2023-03-01,False,8.0,B,9,151,148,baja,2024-08-31,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+328,AASP-0328,M,Suri,blanco,2023-02-04,False,7.4,B,10,152,124,activa,,,1,2026-12-15 03:25:18.848856
+329,AASP-0329,M,Huacaya,blanco,2023-01-03,False,6.7,B,11,157,167,baja,2024-01-07,Venta de macho joven,1,2026-12-15 03:25:18.848856
+330,AASP-0330,H,Suri,LF,2023-03-04,False,6.8,B,12,159,124,baja,2023-07-17,Muerte de cría,1,2026-12-15 03:25:18.848856
+331,AASP-0331,H,Huacaya,café,2023-01-31,False,8.8,B,12,160,124,baja,2024-09-18,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+332,AASP-0332,H,Huacaya,blanco,2023-01-19,False,6.9,B,13,161,105,baja,2024-06-02,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+333,AASP-0333,H,Huacaya,blanco,2023-01-20,False,8.0,B,15,168,170,activa,,,1,2026-12-15 03:25:18.848856
+334,AASP-0334,M,Huacaya,blanco,2023-01-06,False,6.9,B,10,171,136,baja,2024-01-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+335,AASP-0335,M,Huacaya,vicuña,2023-02-19,False,9.4,B,11,172,163,baja,2024-01-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+336,AASP-0336,M,Suri,LF,2023-02-09,False,7.9,C,18,185,203,activa,,,1,2026-12-15 03:25:18.848856
+337,AASP-0337,H,Huacaya,blanco,2023-02-17,False,8.9,C,19,189,262,activa,,,1,2026-12-15 03:25:18.848856
+338,AASP-0338,M,Huacaya,café,2023-02-07,False,7.2,C,24,190,219,baja,2024-01-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+339,AASP-0339,H,Huacaya,blanco,2023-03-27,False,7.3,C,21,193,211,activa,,,1,2026-12-15 03:25:18.848856
+340,AASP-0340,M,Huacaya,gris,2023-01-15,False,8.4,C,22,194,225,baja,2024-03-05,Venta de macho joven,1,2026-12-15 03:25:18.848856
+341,AASP-0341,H,Huacaya,vicuña,2023-01-15,False,7.3,C,24,196,263,activa,,,1,2026-12-15 03:25:18.848856
+342,AASP-0342,H,Huacaya,LF,2023-01-26,False,9.0,C,20,197,186,activa,,,1,2026-12-15 03:25:18.848856
+343,AASP-0343,M,Huacaya,gris,2023-02-08,False,7.9,C,19,198,186,activa,,,1,2026-12-15 03:25:18.848856
+344,AASP-0344,M,Huacaya,blanco,2023-02-26,False,8.6,C,17,201,186,baja,2024-01-04,Venta de macho joven,1,2026-12-15 03:25:18.848856
+345,AASP-0345,H,Huacaya,vicuña,2023-02-05,False,7.5,C,19,202,212,activa,,,1,2026-12-15 03:25:18.848856
+346,AASP-0346,M,Huacaya,LF,2023-01-31,False,7.8,C,20,210,186,activa,,,1,2026-12-15 03:25:18.848856
+347,AASP-0347,H,Huacaya,blanco,2023-03-11,False,6.8,C,23,214,269,baja,2024-10-08,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+348,AASP-0348,M,Huacaya,blanco,2023-02-22,False,7.0,C,23,215,258,baja,2024-04-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+349,AASP-0349,H,Huacaya,blanco,2023-03-17,False,7.2,C,18,220,267,baja,2024-08-16,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+350,AASP-0350,M,Huacaya,LF,2023-01-23,False,7.9,C,18,222,211,baja,2024-04-27,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+351,AASP-0351,M,Suri,vicuña,2023-02-28,False,7.7,C,20,223,269,activa,,,1,2026-12-15 03:25:18.848856
+352,AASP-0352,M,Huacaya,blanco,2023-03-07,False,8.8,C,23,224,225,baja,2024-03-04,Venta de macho joven,1,2026-12-15 03:25:18.848856
+353,AASP-0353,M,Huacaya,blanco,2023-01-24,False,8.2,C,23,227,212,baja,2024-04-07,Venta de macho joven,1,2026-12-15 03:25:18.848856
+354,AASP-0354,M,Huacaya,vicuña,2023-01-18,False,8.3,C,24,229,257,baja,2024-01-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+355,AASP-0355,H,Huacaya,café,2023-01-16,False,6.8,C,21,231,203,activa,,,1,2026-12-15 03:25:18.848856
+356,AASP-0356,M,Suri,blanco,2023-02-07,False,9.1,C,23,232,258,baja,2024-05-26,Venta de macho joven,1,2026-12-15 03:25:18.848856
+357,AASP-0357,M,Huacaya,blanco,2023-01-23,False,7.5,C,20,235,225,activa,,,1,2026-12-15 03:25:18.848856
+358,AASP-0358,M,Huacaya,vicuña,2023-02-13,False,7.6,C,19,245,212,baja,2024-01-22,Venta de macho joven,1,2026-12-15 03:25:18.848856
+359,AASP-0359,M,Huacaya,vicuña,2023-03-08,False,7.1,C,24,246,212,baja,2024-02-01,Venta de macho joven,1,2026-12-15 03:25:18.848856
+360,AASP-0360,H,Huacaya,blanco,2023-03-13,False,7.8,C,23,248,192,baja,2024-07-12,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+361,AASP-0361,M,Suri,blanco,2023-02-12,False,7.6,C,24,250,219,baja,2024-06-06,Venta de macho joven,1,2026-12-15 03:25:18.848856
+362,AASP-0362,H,Huacaya,negro,2023-02-02,False,7.5,C,20,252,211,activa,,,1,2026-12-15 03:25:18.848856
+363,AASP-0363,H,Huacaya,café,2023-03-10,False,9.4,C,21,255,257,baja,2023-04-04,Muerte de cría,1,2026-12-15 03:25:18.848856
+364,AASP-0364,H,Huacaya,LF,2023-02-25,False,9.1,C,18,256,262,activa,,,1,2026-12-15 03:25:18.848856
+365,AASP-0365,M,Suri,blanco,2023-01-12,False,8.5,C,17,272,219,baja,2024-06-23,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+366,AASP-0366,H,Huacaya,blanco,2023-02-16,False,7.9,C,23,273,262,activa,,,1,2026-12-15 03:25:18.848856
+367,AASP-0367,H,Huacaya,LF,2024-02-15,False,7.1,A,5,2,92,activa,,,1,2026-12-15 03:25:18.848856
+368,AASP-0368,H,Huacaya,gris,2024-02-16,False,8.3,A,1,6,16,baja,2025-09-01,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+369,AASP-0369,H,Suri,café,2024-02-15,False,7.8,A,6,8,82,activa,,,1,2026-12-15 03:25:18.848856
+370,AASP-0370,H,Huacaya,gris,2024-03-07,False,8.6,A,2,9,1,baja,2025-09-06,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+371,AASP-0371,M,Huacaya,blanco,2024-01-27,False,6.9,A,4,11,1,baja,2024-12-18,Venta de macho joven,1,2026-12-15 03:25:18.848856
+372,AASP-0372,H,Huacaya,blanco,2024-03-07,False,9.0,A,1,14,92,activa,,,1,2026-12-15 03:25:18.848856
+373,AASP-0373,M,Huacaya,negro,2024-03-20,False,8.8,A,8,15,16,baja,2025-03-03,Venta de macho joven,1,2026-12-15 03:25:18.848856
+374,AASP-0374,M,Huacaya,café,2024-02-14,False,8.3,A,3,17,48,baja,2025-02-08,Venta de macho joven,1,2026-12-15 03:25:18.848856
+375,AASP-0375,H,Suri,negro,2024-02-24,False,8.1,A,3,19,41,activa,,,1,2026-12-15 03:25:18.848856
+376,AASP-0376,M,Huacaya,gris,2024-02-09,False,6.5,A,3,20,7,baja,2025-05-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+377,AASP-0377,M,Huacaya,blanco,2024-01-19,False,7.8,A,8,21,4,baja,2024-11-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+378,AASP-0378,M,Huacaya,vicuña,2024-03-05,False,8.6,A,3,25,64,baja,2025-05-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+379,AASP-0379,M,Huacaya,blanco,2024-02-07,False,7.3,A,3,26,37,baja,2024-12-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+380,AASP-0380,H,Huacaya,gris,2024-02-11,False,7.0,A,4,30,82,baja,2024-02-25,Muerte de cría,1,2026-12-15 03:25:18.848856
+381,AASP-0381,M,Huacaya,vicuña,2024-01-16,False,8.7,A,6,32,79,baja,2025-02-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+382,AASP-0382,M,Huacaya,blanco,2024-02-10,False,8.3,A,6,33,85,baja,2025-05-26,Venta de macho joven,1,2026-12-15 03:25:18.848856
+383,AASP-0383,M,Huacaya,vicuña,2024-03-20,False,8.2,A,6,34,41,baja,2025-05-09,Venta de macho joven,1,2026-12-15 03:25:18.848856
+384,AASP-0384,H,Huacaya,manchado,2024-02-19,False,8.0,A,5,38,82,activa,,,1,2026-12-15 03:25:18.848856
+385,AASP-0385,M,Huacaya,café,2024-01-24,False,7.2,A,4,39,24,baja,2025-05-08,Venta de macho joven,1,2026-12-15 03:25:18.848856
+386,AASP-0386,M,Suri,vicuña,2024-02-12,False,8.0,A,3,42,64,baja,2024-05-13,Muerte de cría,1,2026-12-15 03:25:18.848856
+387,AASP-0387,M,Huacaya,café,2024-02-12,False,8.5,A,1,44,24,baja,2024-12-12,Venta de macho joven,1,2026-12-15 03:25:18.848856
+388,AASP-0388,H,Huacaya,negro,2024-02-08,False,8.3,A,5,50,16,activa,,,1,2026-12-15 03:25:18.848856
+389,AASP-0389,M,Huacaya,vicuña,2024-03-19,False,8.8,A,2,52,89,activa,,,1,2026-12-15 03:25:18.848856
+390,AASP-0390,M,Huacaya,LF,2024-02-24,False,8.5,A,2,53,46,baja,2025-03-20,Venta de macho joven,1,2026-12-15 03:25:18.848856
+391,AASP-0391,M,Huacaya,gris,2024-01-16,False,7.2,A,3,58,85,activa,,,1,2026-12-15 03:25:18.848856
+392,AASP-0392,M,Huacaya,negro,2024-03-06,False,6.6,A,6,59,41,baja,2025-06-09,Venta de macho joven,1,2026-12-15 03:25:18.848856
+393,AASP-0393,H,Huacaya,blanco,2024-02-13,False,7.8,A,7,66,92,activa,,,1,2026-12-15 03:25:18.848856
+394,AASP-0394,M,Huacaya,vicuña,2024-02-02,False,7.6,A,5,68,41,baja,2024-12-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+395,AASP-0395,H,Huacaya,vicuña,2024-01-18,False,6.8,A,8,69,72,activa,,,1,2026-12-15 03:25:18.848856
+396,AASP-0396,H,Huacaya,gris,2024-02-05,False,7.3,A,7,70,54,activa,,,1,2026-12-15 03:25:18.848856
+397,AASP-0397,M,Huacaya,manchado,2024-01-30,False,7.2,A,3,73,89,baja,2025-04-03,Venta de macho joven,1,2026-12-15 03:25:18.848856
+398,AASP-0398,H,Huacaya,gris,2024-01-27,False,7.1,A,5,75,16,activa,,,1,2026-12-15 03:25:18.848856
+399,AASP-0399,M,Suri,blanco,2024-03-12,False,7.7,A,3,81,78,baja,2024-04-30,Muerte de cría,1,2026-12-15 03:25:18.848856
+400,AASP-0400,H,Huacaya,LF,2024-01-15,False,8.3,A,7,87,89,activa,,,1,2026-12-15 03:25:18.848856
+401,AASP-0401,M,Huacaya,gris,2024-02-17,False,7.5,B,14,96,134,baja,2025-04-18,Venta de macho joven,1,2026-12-15 03:25:18.848856
+402,AASP-0402,H,Huacaya,gris,2024-03-14,False,9.0,B,16,97,163,baja,2025-10-20,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+403,AASP-0403,M,Huacaya,café,2024-01-16,False,8.0,B,15,101,173,baja,2025-03-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+404,AASP-0404,H,Huacaya,blanco,2024-01-15,False,8.9,B,15,109,164,activa,,,1,2026-12-15 03:25:18.848856
+405,AASP-0405,M,Huacaya,café,2024-01-28,False,9.4,B,11,111,163,baja,2024-12-11,Venta de macho joven,1,2026-12-15 03:25:18.848856
+406,AASP-0406,M,Huacaya,blanco,2024-01-14,False,8.5,B,16,117,112,baja,2024-11-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+407,AASP-0407,H,Huacaya,LF,2024-02-25,False,8.9,B,16,118,163,activa,,,1,2026-12-15 03:25:18.848856
+408,AASP-0408,H,Huacaya,café,2024-01-30,False,8.1,B,13,120,124,activa,,,1,2026-12-15 03:25:18.848856
+409,AASP-0409,M,Huacaya,vicuña,2024-03-11,False,9.3,B,11,125,183,activa,,,1,2026-12-15 03:25:18.848856
+410,AASP-0410,H,Huacaya,café,2024-02-04,False,7.2,B,14,126,148,baja,2025-07-20,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+411,AASP-0411,M,Huacaya,manchado,2024-01-25,False,7.2,B,13,127,112,baja,2025-02-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+412,AASP-0412,H,Huacaya,LF,2024-02-24,False,7.8,B,15,129,136,activa,,,1,2026-12-15 03:25:18.848856
+413,AASP-0413,M,Huacaya,blanco,2024-02-18,False,9.0,B,11,130,124,activa,,,1,2026-12-15 03:25:18.848856
+414,AASP-0414,M,Huacaya,negro,2024-01-31,False,6.9,B,10,131,128,baja,2025-01-27,Venta de macho joven,1,2026-12-15 03:25:18.848856
+415,AASP-0415,H,Huacaya,LF,2024-02-11,False,9.5,B,9,132,165,activa,,,1,2026-12-15 03:25:18.848856
+416,AASP-0416,M,Huacaya,blanco,2024-02-07,False,7.6,B,12,133,95,activa,,,1,2026-12-15 03:25:18.848856
+417,AASP-0417,H,Huacaya,vicuña,2024-01-30,False,8.6,B,15,135,112,baja,2025-06-17,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+418,AASP-0418,H,Huacaya,gris,2024-03-03,False,7.4,B,10,137,173,activa,,,1,2026-12-15 03:25:18.848856
+419,AASP-0419,H,Suri,manchado,2024-03-14,False,7.9,B,13,140,165,baja,2025-07-12,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+420,AASP-0420,M,Huacaya,café,2024-03-12,False,7.8,B,13,142,167,activa,,,1,2026-12-15 03:25:18.848856
+421,AASP-0421,H,Huacaya,café,2024-03-11,False,7.4,B,16,146,164,baja,2025-06-12,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+422,AASP-0422,H,Huacaya,café,2024-03-10,False,8.9,B,14,147,164,baja,2025-10-12,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+423,AASP-0423,H,Huacaya,vicuña,2024-03-02,False,7.8,B,11,150,128,baja,2025-06-17,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+424,AASP-0424,M,Suri,manchado,2024-01-06,False,7.4,B,10,152,177,baja,2024-12-25,Venta de macho joven,1,2026-12-15 03:25:18.848856
+425,AASP-0425,M,Huacaya,LF,2024-03-08,False,7.4,B,10,158,177,baja,2025-03-04,Venta de macho joven,1,2026-12-15 03:25:18.848856
+426,AASP-0426,M,Suri,café,2024-03-04,False,7.6,B,12,159,183,baja,2025-03-12,Venta de macho joven,1,2026-12-15 03:25:18.848856
+427,AASP-0427,M,Huacaya,blanco,2024-03-15,False,9.2,B,12,160,124,baja,2025-07-06,Venta de macho joven,1,2026-12-15 03:25:18.848856
+428,AASP-0428,M,Huacaya,gris,2024-02-18,False,8.3,B,10,171,182,baja,2025-02-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+429,AASP-0429,H,Huacaya,café,2024-02-27,False,9.2,B,11,172,116,activa,,,1,2026-12-15 03:25:18.848856
+430,AASP-0430,H,Huacaya,blanco,2024-02-07,False,6.9,B,11,175,139,baja,2025-04-07,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+431,AASP-0431,M,Suri,café,2024-01-17,False,7.3,C,18,185,186,activa,,,1,2026-12-15 03:25:18.848856
+432,AASP-0432,M,Huacaya,blanco,2024-03-05,False,8.4,C,19,189,186,baja,2025-01-13,Venta de macho joven,1,2026-12-15 03:25:18.848856
+433,AASP-0433,M,Huacaya,blanco,2024-01-16,False,6.7,C,20,197,225,baja,2024-11-23,Venta de macho joven,1,2026-12-15 03:25:18.848856
+434,AASP-0434,M,Huacaya,blanco,2024-01-21,False,7.1,C,19,198,212,baja,2024-11-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+435,AASP-0435,H,Huacaya,manchado,2024-02-15,False,7.0,C,17,201,186,activa,,,1,2026-12-15 03:25:18.848856
+436,AASP-0436,H,Huacaya,café,2024-02-12,False,9.1,C,19,202,186,activa,,,1,2026-12-15 03:25:18.848856
+437,AASP-0437,M,Suri,blanco,2024-03-15,False,9.5,C,23,204,258,baja,2025-03-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+438,AASP-0438,M,Huacaya,LF,2024-01-17,False,7.3,C,19,205,211,baja,2025-03-03,Venta de macho joven,1,2026-12-15 03:25:18.848856
+439,AASP-0439,M,Huacaya,LF,2024-01-13,False,8.2,C,22,213,262,baja,2024-11-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+440,AASP-0440,M,Huacaya,café,2024-03-18,False,9.4,C,19,221,262,baja,2025-04-29,Venta de macho joven,1,2026-12-15 03:25:18.848856
+441,AASP-0441,H,Suri,café,2024-03-01,False,8.6,C,20,223,267,baja,2025-09-26,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+442,AASP-0442,H,Huacaya,café,2024-01-19,False,7.4,C,21,231,225,activa,,,1,2026-12-15 03:25:18.848856
+443,AASP-0443,M,Suri,blanco,2024-01-21,False,8.2,C,23,237,212,baja,2025-05-04,Venta de macho joven,1,2026-12-15 03:25:18.848856
+444,AASP-0444,H,Huacaya,blanco,2024-01-28,False,6.8,C,21,242,186,activa,,,1,2026-12-15 03:25:18.848856
+445,AASP-0445,H,Huacaya,LF,2024-02-19,False,8.3,C,19,243,269,baja,2025-06-22,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+446,AASP-0446,M,Huacaya,manchado,2024-02-21,False,7.9,C,23,244,257,baja,2025-05-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+447,AASP-0447,H,Huacaya,blanco,2024-01-27,False,6.7,C,19,245,211,activa,,,1,2026-12-15 03:25:18.848856
+448,AASP-0448,M,Huacaya,negro,2024-03-11,False,9.1,C,24,246,262,baja,2025-03-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+449,AASP-0449,H,Huacaya,vicuña,2024-02-27,False,6.7,C,23,248,211,baja,2025-10-12,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+450,AASP-0450,M,Suri,vicuña,2024-02-23,False,7.5,C,24,250,225,baja,2025-03-18,Venta de macho joven,1,2026-12-15 03:25:18.848856
+451,AASP-0451,H,Huacaya,negro,2024-02-22,False,6.7,C,22,251,203,baja,2025-08-18,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+452,AASP-0452,H,Huacaya,vicuña,2024-01-14,False,7.7,C,20,252,203,baja,2025-05-13,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+453,AASP-0453,M,Huacaya,café,2024-02-02,False,7.8,C,17,253,269,activa,,,1,2026-12-15 03:25:18.848856
+454,AASP-0454,H,Huacaya,café,2024-02-28,False,7.5,C,21,254,267,activa,,,1,2026-12-15 03:25:18.848856
+455,AASP-0455,M,Huacaya,blanco,2024-03-17,False,8.3,C,19,261,258,baja,2025-09-19,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+456,AASP-0456,H,Huacaya,negro,2024-01-15,False,6.9,C,21,266,212,activa,,,1,2026-12-15 03:25:18.848856
+457,AASP-0457,H,Huacaya,blanco,2024-02-22,False,6.8,C,20,271,212,activa,,,1,2026-12-15 03:25:18.848856
+458,AASP-0458,M,Suri,blanco,2024-02-20,False,7.2,C,17,272,267,activa,,,1,2026-12-15 03:25:18.848856
+580,AASP-0580,M,Huacaya,vicuña,2026-01-14,False,7.1,A,6,67,89,activa,,,1,2026-12-15 03:25:18.848856
+459,AASP-0459,M,Huacaya,LF,2025-02-27,False,9.3,A,5,2,24,baja,2026-05-15,Venta de macho joven,1,2026-12-15 03:25:18.848856
+460,AASP-0460,M,Suri,negro,2025-01-26,False,6.6,A,8,3,1,baja,2025-11-29,Venta de macho joven,1,2026-12-15 03:25:18.848856
+461,AASP-0461,M,Suri,café,2025-03-06,False,7.2,A,4,5,16,baja,2026-10-16,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+462,AASP-0462,M,Suri,café,2025-02-06,False,6.9,A,6,8,78,baja,2026-05-22,Venta de macho joven,1,2026-12-15 03:25:18.848856
+463,AASP-0463,M,Huacaya,negro,2025-02-24,False,6.8,A,2,9,23,baja,2026-04-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+464,AASP-0464,H,Suri,negro,2025-03-06,False,7.3,A,3,12,92,baja,2026-07-15,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+465,AASP-0465,H,Suri,manchado,2025-01-10,False,9.4,A,3,19,23,activa,,,1,2026-12-15 03:25:18.848856
+466,AASP-0466,H,Huacaya,café,2025-01-17,False,7.9,A,3,20,82,activa,,,1,2026-12-15 03:25:18.848856
+467,AASP-0467,M,Huacaya,blanco,2025-02-25,False,6.5,A,8,21,64,baja,2026-01-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+468,AASP-0468,H,Huacaya,manchado,2025-02-21,False,7.6,A,2,22,54,activa,,,1,2026-12-15 03:25:18.848856
+469,AASP-0469,M,Huacaya,blanco,2025-01-11,False,7.6,A,3,26,48,activa,,,1,2026-12-15 03:25:18.848856
+470,AASP-0470,M,Huacaya,gris,2025-01-24,False,9.2,A,3,27,64,baja,2025-12-11,Venta de macho joven,1,2026-12-15 03:25:18.848856
+471,AASP-0471,H,Huacaya,café,2025-01-21,False,8.3,A,4,30,64,activa,,,1,2026-12-15 03:25:18.848856
+472,AASP-0472,M,Huacaya,blanco,2025-02-14,False,7.7,A,6,32,76,activa,,,1,2026-12-15 03:25:18.848856
+473,AASP-0473,M,Huacaya,vicuña,2025-03-14,False,7.0,A,6,33,85,baja,2026-03-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+474,AASP-0474,M,Huacaya,blanco,2025-01-22,False,9.0,A,6,34,24,baja,2025-12-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+475,AASP-0475,M,Huacaya,LF,2025-03-17,False,7.7,A,7,35,71,baja,2026-06-10,Venta de macho joven,1,2026-12-15 03:25:18.848856
+476,AASP-0476,H,Huacaya,café,2025-01-24,False,6.7,A,5,38,84,activa,,,1,2026-12-15 03:25:18.848856
+477,AASP-0477,M,Suri,manchado,2025-01-13,False,8.5,A,2,43,82,baja,2026-02-13,Venta de macho joven,1,2026-12-15 03:25:18.848856
+478,AASP-0478,M,Huacaya,café,2025-02-27,False,9.0,A,1,44,79,baja,2026-06-08,Venta de macho joven,1,2026-12-15 03:25:18.848856
+479,AASP-0479,M,Huacaya,blanco,2025-02-24,False,8.6,A,3,45,80,baja,2026-07-28,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+480,AASP-0480,M,Huacaya,negro,2025-03-26,False,8.7,A,4,47,71,baja,2026-06-06,Venta de macho joven,1,2026-12-15 03:25:18.848856
+481,AASP-0481,H,Huacaya,blanco,2025-03-11,False,6.8,A,2,51,49,baja,2026-08-20,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+482,AASP-0482,M,Suri,gris,2025-01-13,False,9.0,A,7,56,48,baja,2025-11-19,Venta de macho joven,1,2026-12-15 03:25:18.848856
+483,AASP-0483,M,Huacaya,manchado,2025-02-02,False,6.8,A,3,58,90,activa,,,1,2026-12-15 03:25:18.848856
+484,AASP-0484,M,Huacaya,gris,2025-02-15,False,8.2,A,6,59,4,baja,2026-06-01,Venta de macho joven,1,2026-12-15 03:25:18.848856
+485,AASP-0485,M,Huacaya,café,2025-02-05,False,8.3,A,4,60,82,activa,,,1,2026-12-15 03:25:18.848856
+486,AASP-0486,M,Huacaya,blanco,2025-03-02,False,7.7,A,4,63,37,baja,2026-04-05,Venta de macho joven,1,2026-12-15 03:25:18.848856
+487,AASP-0487,M,Huacaya,negro,2025-01-23,False,6.7,A,7,66,92,baja,2026-04-07,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+488,AASP-0488,H,Huacaya,blanco,2025-03-07,False,6.8,A,8,69,24,activa,,,1,2026-12-15 03:25:18.848856
+489,AASP-0489,H,Huacaya,LF,2025-02-28,False,8.0,A,7,70,85,activa,,,1,2026-12-15 03:25:18.848856
+490,AASP-0490,M,Huacaya,café,2025-02-03,False,9.4,A,5,75,85,baja,2026-04-14,Venta de macho joven,1,2026-12-15 03:25:18.848856
+491,AASP-0491,H,Suri,gris,2025-01-15,False,8.9,A,3,81,90,baja,2026-05-15,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+492,AASP-0492,H,Huacaya,blanco,2025-03-06,False,6.6,A,7,87,41,baja,2026-06-01,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+493,AASP-0493,H,Huacaya,gris,2025-02-01,False,6.6,B,11,93,136,activa,,,1,2026-12-15 03:25:18.848856
+494,AASP-0494,M,Huacaya,manchado,2025-02-19,False,8.4,B,14,96,112,baja,2026-05-27,Venta de macho joven,1,2026-12-15 03:25:18.848856
+495,AASP-0495,M,Huacaya,LF,2025-02-22,False,8.6,B,16,97,170,activa,,,1,2026-12-15 03:25:18.848856
+581,AASP-0581,M,Huacaya,blanco,2026-02-12,False,9.1,A,5,68,64,activa,,,1,2026-12-15 03:25:18.848856
+496,AASP-0496,M,Huacaya,negro,2025-01-28,False,7.2,B,9,98,112,baja,2025-12-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+497,AASP-0497,H,Huacaya,blanco,2025-03-20,False,7.7,B,12,100,163,activa,,,1,2026-12-15 03:25:18.848856
+498,AASP-0498,H,Huacaya,café,2025-01-11,False,8.1,B,11,107,105,activa,,,1,2026-12-15 03:25:18.848856
+499,AASP-0499,M,Huacaya,blanco,2025-02-27,False,8.9,B,11,111,164,baja,2026-03-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+500,AASP-0500,M,Huacaya,gris,2025-01-18,False,8.9,B,14,114,95,baja,2026-02-26,Venta de macho joven,1,2026-12-15 03:25:18.848856
+501,AASP-0501,M,Huacaya,manchado,2025-01-16,False,8.2,B,16,117,134,baja,2025-12-15,Venta de macho joven,1,2026-12-15 03:25:18.848856
+502,AASP-0502,M,Huacaya,vicuña,2025-01-25,False,8.6,B,13,123,173,baja,2026-02-27,Venta de macho joven,1,2026-12-15 03:25:18.848856
+503,AASP-0503,M,Huacaya,café,2025-01-08,False,8.7,B,11,125,136,baja,2026-04-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+504,AASP-0504,M,Huacaya,blanco,2025-03-17,False,7.3,B,15,129,136,activa,,,1,2026-12-15 03:25:18.848856
+505,AASP-0505,M,Huacaya,gris,2025-03-03,False,8.1,B,15,135,105,baja,2026-01-15,Venta de macho joven,1,2026-12-15 03:25:18.848856
+506,AASP-0506,M,Huacaya,vicuña,2025-02-10,False,6.6,B,10,137,154,baja,2026-05-03,Venta de macho joven,1,2026-12-15 03:25:18.848856
+507,AASP-0507,H,Huacaya,gris,2025-03-23,False,7.3,B,9,138,164,activa,,,1,2026-12-15 03:25:18.848856
+508,AASP-0508,H,Suri,blanco,2025-02-14,False,8.1,B,13,140,105,activa,,,1,2026-12-15 03:25:18.848856
+509,AASP-0509,M,Huacaya,blanco,2025-02-24,False,6.6,B,13,142,116,baja,2026-03-14,Venta de macho joven,1,2026-12-15 03:25:18.848856
+510,AASP-0510,H,Huacaya,negro,2025-02-12,False,7.4,B,13,143,164,baja,2026-04-01,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+511,AASP-0511,M,Huacaya,café,2025-03-06,False,8.4,B,15,149,154,baja,2026-02-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+512,AASP-0512,H,Huacaya,blanco,2025-02-15,False,8.8,B,11,150,182,baja,2026-09-17,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+513,AASP-0513,M,Huacaya,gris,2025-01-08,False,7.2,B,15,155,95,baja,2026-03-10,Venta de macho joven,1,2026-12-15 03:25:18.848856
+514,AASP-0514,H,Huacaya,blanco,2025-01-24,False,6.5,B,11,157,116,activa,,,1,2026-12-15 03:25:18.848856
+515,AASP-0515,H,Huacaya,blanco,2025-03-07,False,7.3,B,10,158,167,baja,2025-04-24,Muerte de cría,1,2026-12-15 03:25:18.848856
+516,AASP-0516,M,Suri,LF,2025-02-19,False,8.0,B,12,159,173,baja,2025-05-04,Muerte de cría,1,2026-12-15 03:25:18.848856
+517,AASP-0517,H,Huacaya,vicuña,2025-02-10,False,8.6,B,12,160,148,activa,,,1,2026-12-15 03:25:18.848856
+518,AASP-0518,H,Huacaya,café,2025-01-04,False,8.2,B,15,168,124,activa,,,1,2026-12-15 03:25:18.848856
+519,AASP-0519,H,Huacaya,manchado,2025-03-03,False,6.9,B,10,171,139,baja,2025-05-21,Muerte de cría,1,2026-12-15 03:25:18.848856
+520,AASP-0520,H,Huacaya,blanco,2025-02-22,False,9.2,B,12,178,124,activa,,,1,2026-12-15 03:25:18.848856
+521,AASP-0521,M,Huacaya,LF,2025-03-05,False,8.4,B,16,180,105,baja,2026-06-11,Venta de macho joven,1,2026-12-15 03:25:18.848856
+522,AASP-0522,M,Suri,LF,2025-02-16,False,7.2,B,13,181,116,baja,2026-01-13,Venta de macho joven,1,2026-12-15 03:25:18.848856
+523,AASP-0523,H,Huacaya,café,2025-03-07,False,7.0,C,22,194,186,activa,,,1,2026-12-15 03:25:18.848856
+524,AASP-0524,M,Huacaya,gris,2025-01-11,False,8.2,C,23,195,258,baja,2025-11-12,Venta de macho joven,1,2026-12-15 03:25:18.848856
+525,AASP-0525,H,Huacaya,negro,2025-01-20,False,8.0,C,24,196,188,activa,,,1,2026-12-15 03:25:18.848856
+526,AASP-0526,M,Huacaya,vicuña,2025-03-18,False,8.5,C,20,197,218,baja,2025-08-02,Muerte de cría,1,2026-12-15 03:25:18.848856
+527,AASP-0527,M,Huacaya,gris,2025-01-22,False,9.5,C,19,198,219,baja,2026-03-26,Venta de macho joven,1,2026-12-15 03:25:18.848856
+528,AASP-0528,M,Huacaya,gris,2025-03-06,False,8.4,C,17,201,186,baja,2026-04-21,Venta de macho joven,1,2026-12-15 03:25:18.848856
+529,AASP-0529,H,Suri,gris,2025-01-16,False,8.9,C,23,204,212,baja,2026-08-22,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+530,AASP-0530,H,Huacaya,blanco,2025-01-31,False,7.8,C,17,207,199,activa,,,1,2026-12-15 03:25:18.848856
+531,AASP-0531,H,Huacaya,LF,2025-02-02,False,7.3,C,23,214,216,baja,2026-09-13,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+532,AASP-0532,M,Huacaya,blanco,2025-02-25,False,8.7,C,23,215,267,baja,2026-01-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+533,AASP-0533,M,Huacaya,negro,2025-03-24,False,8.6,C,18,220,209,baja,2026-02-07,Venta de macho joven,1,2026-12-15 03:25:18.848856
+534,AASP-0534,H,Huacaya,blanco,2025-02-24,False,8.9,C,18,222,275,activa,,,1,2026-12-15 03:25:18.848856
+535,AASP-0535,M,Huacaya,gris,2025-03-05,False,7.6,C,24,226,209,baja,2026-04-08,Venta de macho joven,1,2026-12-15 03:25:18.848856
+536,AASP-0536,M,Huacaya,blanco,2025-01-30,False,7.8,C,24,230,219,baja,2025-06-13,Muerte de cría,1,2026-12-15 03:25:18.848856
+537,AASP-0537,H,Huacaya,blanco,2025-03-26,False,6.8,C,21,231,211,activa,,,1,2026-12-15 03:25:18.848856
+538,AASP-0538,M,Huacaya,gris,2025-02-23,False,8.5,C,19,233,203,baja,2026-01-02,Venta de macho joven,1,2026-12-15 03:25:18.848856
+539,AASP-0539,H,Huacaya,vicuña,2025-03-19,False,8.1,C,23,234,216,baja,2026-08-04,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+540,AASP-0540,M,Huacaya,negro,2025-01-27,False,8.2,C,20,235,211,baja,2026-02-22,Venta de macho joven,1,2026-12-15 03:25:18.848856
+541,AASP-0541,M,Huacaya,LF,2025-03-07,False,7.7,C,19,238,211,baja,2026-05-09,Venta de macho joven,1,2026-12-15 03:25:18.848856
+542,AASP-0542,M,Huacaya,blanco,2025-03-10,False,7.8,C,21,242,188,baja,2026-01-24,Venta de macho joven,1,2026-12-15 03:25:18.848856
+543,AASP-0543,M,Huacaya,manchado,2025-02-19,False,9.1,C,23,244,192,baja,2025-12-28,Venta de macho joven,1,2026-12-15 03:25:18.848856
+544,AASP-0544,M,Huacaya,LF,2025-01-10,False,9.1,C,19,245,203,baja,2026-04-20,Venta de macho joven,1,2026-12-15 03:25:18.848856
+545,AASP-0545,H,Huacaya,blanco,2025-01-26,False,8.2,C,18,249,199,activa,,,1,2026-12-15 03:25:18.848856
+546,AASP-0546,M,Suri,LF,2025-01-17,False,7.3,C,24,250,186,baja,2026-02-16,Venta de macho joven,1,2026-12-15 03:25:18.848856
+547,AASP-0547,M,Huacaya,café,2025-02-13,False,8.7,C,22,251,199,activa,,,1,2026-12-15 03:25:18.848856
+548,AASP-0548,M,Huacaya,blanco,2025-03-10,False,9.3,C,21,255,262,baja,2026-06-17,Venta de macho joven,1,2026-12-15 03:25:18.848856
+549,AASP-0549,H,Huacaya,LF,2025-03-20,False,7.0,C,18,256,275,baja,2026-10-16,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+550,AASP-0550,M,Huacaya,manchado,2025-01-10,False,8.6,C,19,261,258,baja,2025-11-14,Venta de macho joven,1,2026-12-15 03:25:18.848856
+551,AASP-0551,M,Huacaya,manchado,2025-01-17,False,9.4,C,20,271,192,activa,,,1,2026-12-15 03:25:18.848856
+552,AASP-0552,H,Suri,gris,2025-03-20,False,7.0,C,17,272,192,baja,2026-05-25,Venta de hembra de reemplazo,1,2026-12-15 03:25:18.848856
+553,AASP-0553,M,Huacaya,café,2025-02-06,False,8.3,C,23,273,208,baja,2025-05-30,Muerte de cría,1,2026-12-15 03:25:18.848856
+554,AASP-0554,M,Huacaya,manchado,2025-01-20,False,8.9,C,23,274,192,activa,,,1,2026-12-15 03:25:18.848856
+555,AASP-0555,H,Huacaya,vicuña,2026-03-06,False,8.2,A,5,2,80,activa,,,1,2026-12-15 03:25:18.848856
+556,AASP-0556,M,Suri,vicuña,2026-02-24,False,9.0,A,8,3,84,activa,,,1,2026-12-15 03:25:18.848856
+557,AASP-0557,M,Huacaya,blanco,2026-01-24,False,8.1,A,1,6,84,baja,2026-12-08,Venta de macho joven,1,2026-12-15 03:25:18.848856
+558,AASP-0558,H,Huacaya,café,2026-02-21,False,6.6,A,2,9,7,activa,,,1,2026-12-15 03:25:18.848856
+559,AASP-0559,H,Huacaya,blanco,2026-03-18,False,8.6,A,4,11,78,activa,,,1,2026-12-15 03:25:18.848856
+560,AASP-0560,M,Suri,blanco,2026-03-23,False,8.9,A,3,19,85,activa,,,1,2026-12-15 03:25:18.848856
+561,AASP-0561,H,Huacaya,manchado,2026-01-21,False,8.1,A,3,20,16,activa,,,1,2026-12-15 03:25:18.848856
+562,AASP-0562,H,Huacaya,blanco,2026-01-21,False,7.2,A,8,21,48,activa,,,1,2026-12-15 03:25:18.848856
+563,AASP-0563,M,Huacaya,café,2026-02-04,False,6.8,A,2,22,90,activa,,,1,2026-12-15 03:25:18.848856
+564,AASP-0564,H,Huacaya,blanco,2026-02-21,False,9.0,A,3,26,79,activa,,,1,2026-12-15 03:25:18.848856
+565,AASP-0565,H,Huacaya,blanco,2026-01-10,False,9.5,A,2,28,4,activa,,,1,2026-12-15 03:25:18.848856
+566,AASP-0566,M,Suri,blanco,2026-02-27,False,7.1,A,5,31,54,activa,,,1,2026-12-15 03:25:18.848856
+567,AASP-0567,H,Huacaya,manchado,2026-01-17,False,9.1,A,6,33,91,activa,,,1,2026-12-15 03:25:18.848856
+568,AASP-0568,M,Huacaya,LF,2026-01-25,False,7.3,A,6,34,79,activa,,,1,2026-12-15 03:25:18.848856
+569,AASP-0569,M,Huacaya,vicuña,2026-02-14,False,7.1,A,7,35,84,activa,,,1,2026-12-15 03:25:18.848856
+570,AASP-0570,M,Huacaya,blanco,2026-03-03,False,7.3,A,5,38,37,activa,,,1,2026-12-15 03:25:18.848856
+571,AASP-0571,M,Huacaya,gris,2026-01-22,False,7.7,A,4,39,16,activa,,,1,2026-12-15 03:25:18.848856
+572,AASP-0572,M,Huacaya,negro,2026-01-29,False,7.6,A,1,44,4,activa,,,1,2026-12-15 03:25:18.848856
+573,AASP-0573,M,Huacaya,blanco,2026-02-27,False,6.8,A,3,45,1,activa,,,1,2026-12-15 03:25:18.848856
+574,AASP-0574,M,Huacaya,café,2026-02-27,False,6.7,A,4,47,92,activa,,,1,2026-12-15 03:25:18.848856
+575,AASP-0575,H,Huacaya,café,2026-03-16,False,7.9,A,2,52,54,activa,,,1,2026-12-15 03:25:18.848856
+576,AASP-0576,M,Huacaya,café,2026-02-23,False,8.9,A,3,58,48,activa,,,1,2026-12-15 03:25:18.848856
+577,AASP-0577,H,Huacaya,blanco,2026-02-12,False,7.6,A,6,59,90,activa,,,1,2026-12-15 03:25:18.848856
+578,AASP-0578,H,Huacaya,LF,2026-02-27,False,9.4,A,4,63,78,activa,,,1,2026-12-15 03:25:18.848856
+579,AASP-0579,H,Huacaya,vicuña,2026-03-26,False,8.9,A,7,66,16,activa,,,1,2026-12-15 03:25:18.848856
+582,AASP-0582,H,Huacaya,blanco,2026-02-19,False,9.1,A,7,70,41,activa,,,1,2026-12-15 03:25:18.848856
+583,AASP-0583,M,Huacaya,blanco,2026-03-05,False,6.8,A,5,75,4,activa,,,1,2026-12-15 03:25:18.848856
+584,AASP-0584,M,Huacaya,vicuña,2026-02-06,False,9.2,A,7,87,71,baja,2026-04-07,Muerte de cría,1,2026-12-15 03:25:18.848856
+585,AASP-0585,H,Huacaya,gris,2026-01-28,False,7.7,B,16,97,105,activa,,,1,2026-12-15 03:25:18.848856
+586,AASP-0586,M,Huacaya,blanco,2026-02-05,False,8.0,B,9,99,95,activa,,,1,2026-12-15 03:25:18.848856
+587,AASP-0587,H,Huacaya,blanco,2026-03-09,False,8.1,B,12,100,148,activa,,,1,2026-12-15 03:25:18.848856
+588,AASP-0588,H,Huacaya,negro,2026-02-20,False,7.4,B,14,102,154,activa,,,1,2026-12-15 03:25:18.848856
+589,AASP-0589,M,Huacaya,manchado,2026-01-14,False,7.9,B,11,107,182,activa,,,1,2026-12-15 03:25:18.848856
+590,AASP-0590,M,Huacaya,blanco,2026-03-13,False,9.2,B,15,109,148,activa,,,1,2026-12-15 03:25:18.848856
+591,AASP-0591,M,Huacaya,blanco,2026-03-05,False,8.1,B,11,111,105,activa,,,1,2026-12-15 03:25:18.848856
+592,AASP-0592,M,Huacaya,gris,2026-03-23,False,8.5,B,12,115,163,activa,,,1,2026-12-15 03:25:18.848856
+593,AASP-0593,M,Huacaya,blanco,2026-01-31,False,9.3,B,16,117,177,baja,2026-12-10,Venta de macho joven,1,2026-12-15 03:25:18.848856
+594,AASP-0594,M,Huacaya,café,2026-03-10,False,8.9,B,16,118,145,activa,,,1,2026-12-15 03:25:18.848856
+595,AASP-0595,M,Huacaya,blanco,2026-01-22,False,7.2,B,15,129,95,activa,,,1,2026-12-15 03:25:18.848856
+596,AASP-0596,M,Huacaya,blanco,2026-01-10,False,8.8,B,9,132,95,activa,,,1,2026-12-15 03:25:18.848856
+597,AASP-0597,M,Huacaya,café,2026-03-02,False,7.7,B,15,135,116,activa,,,1,2026-12-15 03:25:18.848856
+598,AASP-0598,M,Huacaya,blanco,2026-02-04,False,6.8,B,10,137,182,baja,2026-07-02,Muerte de cría,1,2026-12-15 03:25:18.848856
+599,AASP-0599,M,Huacaya,café,2026-02-27,False,9.4,B,9,138,163,activa,,,1,2026-12-15 03:25:18.848856
+600,AASP-0600,M,Suri,café,2026-01-26,False,7.2,B,13,140,145,baja,2026-11-29,Venta de macho joven,1,2026-12-15 03:25:18.848856
+601,AASP-0601,M,Huacaya,blanco,2026-03-21,False,7.1,B,13,142,136,activa,,,1,2026-12-15 03:25:18.848856
+602,AASP-0602,M,Huacaya,café,2026-01-16,False,7.7,B,13,143,139,activa,,,1,2026-12-15 03:25:18.848856
+603,AASP-0603,M,Huacaya,blanco,2026-02-25,False,7.2,B,11,150,124,activa,,,1,2026-12-15 03:25:18.848856
+604,AASP-0604,H,Suri,negro,2026-01-20,False,7.1,B,9,151,182,activa,,,1,2026-12-15 03:25:18.848856
+605,AASP-0605,M,Huacaya,café,2026-02-27,False,8.0,B,9,156,104,activa,,,1,2026-12-15 03:25:18.848856
+606,AASP-0606,H,Suri,blanco,2026-02-12,False,6.8,B,12,159,116,activa,,,1,2026-12-15 03:25:18.848856
+607,AASP-0607,M,Huacaya,blanco,2026-02-06,False,9.0,B,15,168,105,activa,,,1,2026-12-15 03:25:18.848856
+608,AASP-0608,H,Huacaya,gris,2026-02-13,False,6.7,B,10,171,104,activa,,,1,2026-12-15 03:25:18.848856
+609,AASP-0609,H,Huacaya,LF,2026-01-20,False,8.6,B,11,175,154,activa,,,1,2026-12-15 03:25:18.848856
+610,AASP-0610,M,Suri,blanco,2026-02-27,False,8.4,B,13,181,145,activa,,,1,2026-12-15 03:25:18.848856
+611,AASP-0611,M,Huacaya,blanco,2026-03-11,False,9.2,C,23,195,203,activa,,,1,2026-12-15 03:25:18.848856
+612,AASP-0612,H,Huacaya,blanco,2026-03-16,False,9.2,C,24,196,212,baja,2026-04-05,Muerte de cría,1,2026-12-15 03:25:18.848856
+613,AASP-0613,M,Huacaya,blanco,2026-03-18,False,9.0,C,20,197,186,activa,,,1,2026-12-15 03:25:18.848856
+614,AASP-0614,M,Huacaya,blanco,2026-01-21,False,8.3,C,19,198,192,baja,2026-11-19,Venta de macho joven,1,2026-12-15 03:25:18.848856
+615,AASP-0615,M,Suri,LF,2026-02-08,False,8.9,C,23,204,188,activa,,,1,2026-12-15 03:25:18.848856
+616,AASP-0616,M,Huacaya,negro,2026-02-25,False,7.5,C,19,205,267,activa,,,1,2026-12-15 03:25:18.848856
+617,AASP-0617,H,Huacaya,blanco,2026-01-24,False,7.4,C,17,207,199,activa,,,1,2026-12-15 03:25:18.848856
+618,AASP-0618,H,Huacaya,blanco,2026-03-02,False,7.8,C,20,210,258,baja,2026-06-03,Muerte de cría,1,2026-12-15 03:25:18.848856
+619,AASP-0619,H,Huacaya,vicuña,2026-01-21,False,8.0,C,22,213,186,activa,,,1,2026-12-15 03:25:18.848856
+620,AASP-0620,M,Huacaya,negro,2026-01-22,False,7.4,C,23,214,268,activa,,,1,2026-12-15 03:25:18.848856
+621,AASP-0621,H,Huacaya,manchado,2026-03-03,False,8.9,C,23,215,203,activa,,,1,2026-12-15 03:25:18.848856
+622,AASP-0622,H,Suri,blanco,2026-01-26,False,8.7,C,20,223,188,activa,,,1,2026-12-15 03:25:18.848856
+623,AASP-0623,H,Suri,café,2026-02-21,False,9.2,C,23,232,216,activa,,,1,2026-12-15 03:25:18.848856
+624,AASP-0624,H,Huacaya,negro,2026-03-15,False,9.1,C,23,234,262,activa,,,1,2026-12-15 03:25:18.848856
+625,AASP-0625,M,Huacaya,negro,2026-03-19,False,7.2,C,20,235,216,activa,,,1,2026-12-15 03:25:18.848856
+626,AASP-0626,H,Huacaya,blanco,2026-01-22,False,9.2,C,21,242,212,activa,,,1,2026-12-15 03:25:18.848856
+627,AASP-0627,M,Huacaya,café,2026-01-18,False,8.2,C,19,245,192,activa,,,1,2026-12-15 03:25:18.848856
+628,AASP-0628,H,Huacaya,LF,2026-01-23,False,8.1,C,24,246,225,activa,,,1,2026-12-15 03:25:18.848856
+629,AASP-0629,H,Suri,vicuña,2026-01-31,False,7.2,C,19,247,188,activa,,,1,2026-12-15 03:25:18.848856
+630,AASP-0630,H,Suri,LF,2026-03-22,False,6.9,C,24,250,203,activa,,,1,2026-12-15 03:25:18.848856
+631,AASP-0631,M,Huacaya,vicuña,2026-02-10,False,9.4,C,22,251,188,activa,,,1,2026-12-15 03:25:18.848856
+632,AASP-0632,M,Huacaya,gris,2026-01-13,False,7.4,C,20,252,216,activa,,,1,2026-12-15 03:25:18.848856
+633,AASP-0633,H,Huacaya,negro,2026-03-07,False,6.7,C,21,254,209,activa,,,1,2026-12-15 03:25:18.848856
+634,AASP-0634,H,Huacaya,blanco,2026-03-09,False,8.4,C,21,255,257,activa,,,1,2026-12-15 03:25:18.848856
+635,AASP-0635,M,Huacaya,LF,2026-01-18,False,6.8,C,18,256,188,activa,,,1,2026-12-15 03:25:18.848856
+636,AASP-0636,H,Huacaya,blanco,2026-03-28,False,8.1,C,20,271,225,activa,,,1,2026-12-15 03:25:18.848856
+637,AASP-0637,H,Huacaya,LF,2026-01-19,False,6.9,C,23,273,192,activa,,,1,2026-12-15 03:25:18.848856
+638,AASP-0638,M,Huacaya,gris,2026-01-20,False,9.4,A,6,289,85,baja,2026-03-29,Muerte de cría,1,2026-12-15 03:25:18.848856
+639,AASP-0639,M,Huacaya,blanco,2026-02-21,False,8.1,A,8,301,82,activa,,,1,2026-12-15 03:25:18.848856
+640,AASP-0640,M,Huacaya,gris,2026-02-28,False,7.1,B,14,308,128,activa,,,1,2026-12-15 03:25:18.848856
