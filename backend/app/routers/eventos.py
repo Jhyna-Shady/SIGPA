@@ -2,7 +2,7 @@
 from datetime import date, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -10,6 +10,7 @@ from ..database import get_db
 from ..models import Alpaca, Empadre, Esquila, EventoSanitario, Nacimiento, Usuario
 from ..schemas import (
     Anulacion,
+    CompletarSanitario,
     DiagnosticoPrenez,
     EmpadreCrear,
     EmpadreOut,
@@ -76,6 +77,48 @@ def registrar_sanidad(datos: SanitarioCrear, db: Session = Depends(get_db),
     db.add(ev)
     db.flush()
     auditar(db, u, "sanidad.registrar", "evento_sanitario", ev.id, detalle={"alpaca": a.codigo, "tipo": ev.tipo})
+    db.commit()
+    return ev
+
+
+@router.get("/sanidad/pendientes")
+def pendientes_sanidad(grupo: str | None = Query(None, pattern="^[ABC]$"), limite: int = Query(100, le=1000),
+                       db: Session = Depends(get_db), u: Usuario = Depends(requiere("sanidad.completar"))):
+    """Cola de trabajo del técnico: registros vigentes a los que les falta algún dato obligatorio."""
+    q = (select(EventoSanitario).join(Alpaca, Alpaca.id == EventoSanitario.alpaca_id)
+         .where(EventoSanitario.anulado.is_(False),
+                or_(EventoSanitario.lote.is_(None), EventoSanitario.responsable.is_(None),
+                    (EventoSanitario.tipo == "vacunacion")
+                    & or_(EventoSanitario.producto.is_(None), EventoSanitario.dosis.is_(None))))
+         .order_by(EventoSanitario.fecha_evento.desc(), EventoSanitario.id.desc()))
+    if grupo:
+        q = q.where(Alpaca.grupo == grupo)
+    filas = db.scalars(q).all()
+    por_grupo = {g: sum(1 for f in filas if f.alpaca_grupo == g) for g in ("A", "B", "C")}
+    return {"total": len(filas), "por_grupo": por_grupo,
+            "items": [SanitarioOut.model_validate(f) for f in filas[:limite]]}
+
+
+@router.patch("/sanidad/{evento_id}/completar", response_model=SanitarioOut)
+def completar_sanidad(evento_id: int, datos: CompletarSanitario, db: Session = Depends(get_db),
+                      u: Usuario = Depends(requiere("sanidad.completar"))):
+    """Rellena datos faltantes con su sustento. No permite cambiar un dato ya registrado."""
+    ev = db.get(EventoSanitario, evento_id)
+    if ev is None:
+        raise HTTPException(404, "Evento no encontrado.")
+    if ev.anulado:
+        raise HTTPException(409, "No se puede completar un evento anulado.")
+    nuevos = datos.model_dump(exclude={"sustento"}, exclude_none=True)
+    if not nuevos:
+        raise HTTPException(422, "Indique al menos un dato para completar.")
+    ocupados = [c for c in nuevos if getattr(ev, c)]
+    if ocupados:
+        raise HTTPException(409, f"Estos datos ya estaban registrados y no se sobrescriben: {', '.join(ocupados)}. "
+                                 "Si son incorrectos, anule el evento y regístrelo de nuevo.")
+    for c, v in nuevos.items():
+        setattr(ev, c, v.strip())
+    auditar(db, u, "sanidad.completar", "evento_sanitario", ev.id,
+            detalle={"campos": nuevos, "sustento": datos.sustento, "faltan_aun": ev.campos_faltantes})
     db.commit()
     return ev
 

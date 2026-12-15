@@ -1,7 +1,9 @@
+import { PawPrint } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { api, fmt, hoy, type Alpaca, type Productor } from '../api'
 import { useAuth } from '../auth'
+import AlpacaInput from '../components/AlpacaInput'
 import { Alerta, Campo, Cargando, Estado, Grupo, useCarga, useEnvio } from '../components/ui'
 
 const POR_PAGINA = 25
@@ -24,7 +26,8 @@ export default function Alpacas() {
     <>
       <div className="fila entre">
         <div>
-          <h1>Alpacas</h1>
+          <span className="nivel"><PawPrint size={13} /> Nivel 1 · TPS</span>
+      <h1>Alpacas</h1>
           <p className="sub">Registro maestro del hato{usuario?.rol === 'productor' ? ' (solo su hato)' : ''}.</p>
         </div>
         {puede('alpaca.crear') && !mostrarForm && <button onClick={() => setSp({ nueva: '1' })}>+ Nueva alpaca</button>}
@@ -104,8 +107,8 @@ function NuevaAlpaca({ onCerrar, onCreada }: { onCerrar: () => void; onCreada: (
             {productores.datos?.map((p) => <option key={p.id} value={p.id}>{p.codigo} – {p.nombre}</option>)}
           </select>
         </Campo>
-        <Campo label="Código de la madre"><input value={f.madre} onChange={(e) => set('madre', e.target.value.toUpperCase())} /></Campo>
-        <Campo label="Código del padre"><input value={f.padre} onChange={(e) => set('padre', e.target.value.toUpperCase())} /></Campo>
+        <AlpacaInput label="Madre (opcional)" sexo="H" value={f.madre} onChange={(v) => set('madre', v)} />
+        <AlpacaInput label="Padre (opcional)" sexo="M" value={f.padre} onChange={(v) => set('padre', v)} />
         <label className="campo check"><input type="checkbox" checked={f.fecha_estimada} onChange={(e) => set('fecha_estimada', e.target.checked)} /> Fecha de nacimiento estimada</label>
       </div>
       <Alerta>{error}</Alerta>

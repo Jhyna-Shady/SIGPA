@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { api, fmt, type Kpi } from '../api'
-import { Lineas } from '../components/charts'
+import { ChartColumn } from 'lucide-react'
+import { Columnas, Lineas } from '../components/charts'
+import KpiCard from '../components/KpiCard'
 import { Alerta, Campo, Cargando, Grupo, useCarga } from '../components/ui'
 
 const ORDEN = ['cobertura_vacunacion', 'natalidad', 'fibra_promedio', 'conformidad_registros'] as const
@@ -10,6 +12,7 @@ const CORTO: Record<Clave, string> = {
 }
 const UNIDAD: Record<Clave, string> = { cobertura_vacunacion: '%', natalidad: '%', fibra_promedio: 'kg/alpaca', conformidad_registros: '%' }
 
+interface Evolucion { meses: string[]; series: Record<string, number[]> }
 interface Tendencia { series: ({ anio: number; grupo: string } & Record<Clave, number | null>)[] }
 
 export default function Reportes() {
@@ -19,7 +22,9 @@ export default function Reportes() {
   const kpis = useCarga(() => api<{ kpis: Record<Clave, Kpi> }>('/reportes/kpis', { params: aplicado }), [aplicado])
   const porGrupo = useCarga(() => api<Record<string, Record<Clave, Kpi>>>('/reportes/kpis-por-grupo', { params: { inicio: aplicado.inicio, fin: aplicado.fin, vacuna: aplicado.vacuna, edad_min_meses: aplicado.edad_min_meses } }), [aplicado])
   const tend = useCarga(() => api<Tendencia>('/reportes/tendencias', { params: { desde: anio - 3, hasta: anio, vacuna: aplicado.vacuna } }), [aplicado.vacuna])
+  const evo = useCarga(() => api<Evolucion>('/reportes/evolucion-mensual', { params: { desde: aplicado.inicio, hasta: aplicado.fin, grupo: aplicado.grupo } }), [aplicado])
   const [verTabla, setVerTabla] = useState(false)
+  const [verTablaEvo, setVerTablaEvo] = useState(false)
   const set = (k: string, v: string) => setF({ ...f, [k]: v })
 
   const anios = [...new Set(tend.datos?.series.map((s) => s.anio))].sort()
@@ -30,7 +35,8 @@ export default function Reportes() {
 
   return (
     <>
-      <h1>Reportes MIS</h1>
+      <span className="nivel"><ChartColumn size={13} /> Nivel 2 · MIS</span>
+      <h1>Tablero de indicadores</h1>
       <p className="sub">Cada indicador declara su fórmula, universo, filtros y advertencias. Si no hay denominador se informa «No calculable», nunca 0 %.</p>
       <form className="card fila" onSubmit={(e) => { e.preventDefault(); setAplicado(f) }}>
         <Campo label="Desde"><input type="date" value={f.inicio} onChange={(e) => set('inicio', e.target.value)} required /></Campo>
@@ -43,8 +49,8 @@ export default function Reportes() {
       </form>
       <Alerta>{kpis.error}</Alerta>
       {kpis.cargando && !kpis.datos ? <Cargando /> : kpis.datos && (
-        <div className="grid g4">
-          {ORDEN.map((k) => <TarjetaKpi key={k} k={kpis.datos!.kpis[k]} />)}
+        <div className="grid g4" style={{ marginBottom: 20 }}>
+          {ORDEN.map((k) => <KpiCard key={k} clave={k} k={kpis.datos!.kpis[k]} />)}
         </div>
       )}
 
@@ -63,6 +69,26 @@ export default function Reportes() {
             ))}</tbody>
           </table></div>
         ) : <Cargando />}
+      </div>
+
+      <div className="card">
+        <div className="fila entre">
+          <h2>Actividad de registro por mes{aplicado.grupo && ` · grupo ${aplicado.grupo}`}</h2>
+          <button className="sec" onClick={() => setVerTablaEvo(!verTablaEvo)}>{verTablaEvo ? 'Ver gráficos' : 'Ver tabla'}</button>
+        </div>
+        <p className="muted small">Cuántos eventos se registraron cada mes del periodo. Sirve para ver campañas (vacunación, esquila) y meses sin registro.</p>
+        {!evo.datos ? <Cargando /> : verTablaEvo ? (
+          <div className="tabla-scroll"><table>
+            <thead><tr><th>Mes</th>{Object.keys(evo.datos.series).map((k) => <th key={k} className="num">{k}</th>)}</tr></thead>
+            <tbody>{evo.datos.meses.map((m, i) => (
+              <tr key={m}><td className="mono">{m}</td>{Object.values(evo.datos!.series).map((v, j) => <td key={j} className="num">{v[i]}</td>)}</tr>
+            ))}</tbody>
+          </table></div>
+        ) : (
+          <div className="grid g4">
+            {Object.entries(evo.datos.series).map(([k, v]) => <Columnas key={k} titulo={k} etiquetas={evo.datos!.meses} valores={v} />)}
+          </div>
+        )}
       </div>
 
       <div className="card">
@@ -86,21 +112,5 @@ export default function Reportes() {
         <p className="muted small">El año en curso puede estar incompleto (fecha de corte: hoy). Natalidad del año = partos ocurridos ese año.</p>
       </div>
     </>
-  )
-}
-
-function TarjetaKpi({ k }: { k: Kpi }) {
-  return (
-    <div className="card kpi" style={{ marginBottom: 0 }}>
-      <div className="muted small">{k.nombre}</div>
-      {k.valor === null ? <div className="nc">{k.mensaje}</div> : <div className="valor">{fmt.num(k.valor)}<small>{k.unidad}</small></div>}
-      <div className="small mono">{fmt.num(k.numerador)} / {fmt.num(k.denominador, 0)}</div>
-      <details>
-        <summary>Ficha del indicador</summary>
-        <p><strong>Fórmula:</strong> {k.formula}</p>
-        <p><strong>Universo:</strong> {k.universo}</p>
-        <ul>{k.advertencias.map((a) => <li key={a}>{a}</li>)}</ul>
-      </details>
-    </div>
   )
 }

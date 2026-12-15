@@ -1,7 +1,9 @@
+import { HeartPulse } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { api, fmt, hoy } from '../api'
 import { useAuth } from '../auth'
+import AlpacaInput from '../components/AlpacaInput'
 import { Alerta, Campo, Cargando, useCarga, useEnvio } from '../components/ui'
 
 interface Emp { id: number; hembra_id: number; hembra_codigo: string; macho_codigo: string; fecha_empadre: string; diagnostico_prenez: string | null; fecha_diagnostico: string | null; anulado: boolean }
@@ -16,6 +18,7 @@ export default function Reproduccion() {
   const nac = useCarga(() => api<Nac[]>('/nacimientos', { params: { codigo, limite: 100 } }), [codigo])
   return (
     <>
+      <span className="nivel"><HeartPulse size={13} /> Nivel 1 · TPS</span>
       <h1>Reproducción</h1>
       <p className="sub">Empadres, diagnóstico de preñez y nacimientos. Gestación aceptada: 300–380 días tras el empadre.</p>
       <div className="tabs">
@@ -79,9 +82,9 @@ function FormEmpadre({ codigo, onOk }: { codigo: string; onOk: () => void }) {
   return (
     <form className="card" onSubmit={guardar}>
       <h2>Registrar empadre</h2>
-      <div className="fila">
-        <Campo label="Hembra *"><input value={f.hembra_codigo} onChange={(e) => setF({ ...f, hembra_codigo: e.target.value.toUpperCase() })} required /></Campo>
-        <Campo label="Macho *"><input value={f.macho_codigo} onChange={(e) => setF({ ...f, macho_codigo: e.target.value.toUpperCase() })} required /></Campo>
+      <div className="fila" style={{ alignItems: 'flex-start' }}>
+        <AlpacaInput label="Hembra *" sexo="H" value={f.hembra_codigo} onChange={(v) => setF({ ...f, hembra_codigo: v })} required />
+        <AlpacaInput label="Macho *" sexo="M" value={f.macho_codigo} onChange={(v) => setF({ ...f, macho_codigo: v })} required />
         <Campo label="Fecha *"><input type="date" max={hoy()} value={f.fecha_empadre} onChange={(e) => setF({ ...f, fecha_empadre: e.target.value })} required /></Campo>
         <button disabled={env.enviando}>Registrar</button>
       </div>
@@ -107,9 +110,9 @@ function FormNacimiento({ codigo, onOk }: { codigo: string; onOk: () => void }) 
     <form className="card" onSubmit={guardar}>
       <h2>Registrar nacimiento</h2>
       <div className="grid g4">
-        <Campo label="Madre *"><input value={f.madre_codigo} onChange={(e) => set('madre_codigo', e.target.value.toUpperCase())} required /></Campo>
+        <AlpacaInput label="Madre *" sexo="H" value={f.madre_codigo} onChange={(v) => set('madre_codigo', v)} required />
         <Campo label="N.º de empadre (opcional)"><input type="number" value={f.empadre_id} onChange={(e) => set('empadre_id', e.target.value)} /></Campo>
-        <Campo label="Padre (si no hay empadre)"><input value={f.padre_codigo} onChange={(e) => set('padre_codigo', e.target.value.toUpperCase())} /></Campo>
+        <AlpacaInput label="Padre (si no hay empadre)" sexo="M" value={f.padre_codigo} onChange={(v) => set('padre_codigo', v)} />
         <Campo label="Fecha *"><input type="date" max={hoy()} value={f.fecha_nacimiento} onChange={(e) => set('fecha_nacimiento', e.target.value)} required /></Campo>
         <Campo label="Resultado"><select value={f.vivo} onChange={(e) => set('vivo', e.target.value)}><option value="si">Cría viva</option><option value="no">Cría muerta</option></select></Campo>
         <Campo label="Sexo de la cría"><select value={f.sexo_cria} onChange={(e) => set('sexo_cria', e.target.value)}><option value="H">Hembra</option><option value="M">Macho</option><option value="">Sin dato</option></select></Campo>

@@ -1,4 +1,5 @@
-# Base de datos PostgreSQL para desarrollo local de SIGPA.
+# SIGPA completo con un solo comando:  docker compose up --build
+# Interfaz y API: http://localhost:8000   ·   Documentación de la API: http://localhost:8000/docs
 services:
   db:
     image: postgres:16
@@ -7,9 +8,27 @@ services:
       POSTGRES_PASSWORD: sigpa
       POSTGRES_DB: sigpa
     ports:
-      - "5432:5432"
+      - "5433:5432"   # 5433 para no chocar con un PostgreSQL local
     volumes:
       - ./docs/crear_bd_pruebas.sql:/docker-entrypoint-initdb.d/01_pruebas.sql:ro
       - sigpa_datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sigpa -d sigpa"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    environment:
+      SIGPA_DATABASE_URL: postgresql+psycopg://sigpa:sigpa@db:5432/sigpa
+      SIGPA_TEST_DATABASE_URL: postgresql+psycopg://sigpa:sigpa@db:5432/sigpa_test
+      SIGPA_SECRET_KEY: ${SIGPA_SECRET_KEY:-cambiar-esta-clave-en-produccion-sigpa-2026}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
 volumes:
   sigpa_datos:

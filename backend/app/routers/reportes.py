@@ -53,6 +53,37 @@ def tendencias(desde: int = Query(2023, ge=2000), hasta: int = Query(2026, le=21
     return {"vacuna": vacuna, "series": filas}
 
 
+@router.get("/evolucion-mensual")
+def evolucion_mensual(desde: date, hasta: date, grupo: str | None = Query(None, pattern="^[ABC]$"),
+                      db: Session = Depends(get_db), u: Usuario = Depends(requiere("reportes.ver"))):
+    """Eventos registrados por mes y módulo (registros vigentes, no anulados)."""
+    _rango(desde, hasta)
+    meses = []
+    m = date(desde.year, desde.month, 1)
+    while m <= hasta and len(meses) < 60:
+        meses.append(m.strftime("%Y-%m"))
+        m = date(m.year + (m.month == 12), m.month % 12 + 1, 1)
+
+    def serie(modelo, col_fecha, col_alpaca):
+        mes = func.to_char(col_fecha, "YYYY-MM")
+        q = (select(mes, func.count(modelo.id)).join(Alpaca, Alpaca.id == col_alpaca)
+             .where(modelo.anulado.is_(False), col_fecha.between(desde, hasta)))
+        if grupo:
+            q = q.where(Alpaca.grupo == grupo)
+        datos = dict(db.execute(q.group_by(mes)).all())
+        return [datos.get(x, 0) for x in meses]
+
+    return {
+        "meses": meses,
+        "series": {
+            "Sanidad": serie(EventoSanitario, EventoSanitario.fecha_evento, EventoSanitario.alpaca_id),
+            "Empadres": serie(Empadre, Empadre.fecha_empadre, Empadre.hembra_id),
+            "Nacimientos": serie(Nacimiento, Nacimiento.fecha_nacimiento, Nacimiento.madre_id),
+            "Esquilas": serie(Esquila, Esquila.fecha_esquila, Esquila.alpaca_id),
+        },
+    }
+
+
 @router.get("/resumen")
 def resumen(db: Session = Depends(get_db), u: Usuario = Depends(requiere("reportes.ver"))):
     por_grupo = db.execute(

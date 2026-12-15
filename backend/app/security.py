@@ -23,6 +23,7 @@ PERMISOS: dict[str, set[str]] = {
     "sanidad.ver": {"productor", "tecnico", "administrador"},
     "sanidad.registrar": {"productor", "tecnico"},  # productor: solo 'incidencia'
     "sanidad.anular": {"productor", "tecnico", "administrador"},  # productor: solo sus incidencias
+    "sanidad.completar": {"tecnico", "administrador"},
     "reproduccion.ver": {"productor", "tecnico", "administrador"},
     "reproduccion.registrar": {"productor", "tecnico", "administrador"},
     "produccion.ver": {"productor", "tecnico", "administrador"},
@@ -35,6 +36,7 @@ PERMISOS: dict[str, set[str]] = {
     "usuarios.gestionar": {"sistemas"},
     "auditoria.ver": {"sistemas", "administrador"},
     "respaldo.generar": {"sistemas"},
+    "demo.reiniciar": {"sistemas"},
 }
 
 

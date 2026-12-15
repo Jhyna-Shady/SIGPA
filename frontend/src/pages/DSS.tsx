@@ -1,8 +1,10 @@
+import { Scale } from 'lucide-react'
 import { useMemo, useState, type FormEvent } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { api, fmt, hoy, type Configuracion, type Escenario } from '../api'
 import { useAuth } from '../auth'
 import { BarrasApiladas, type Segmento } from '../components/charts'
-import { Alerta, Campo, Cargando, Estado, Grupo, GRUPO_COLOR, useCarga, useEnvio } from '../components/ui'
+import { Alerta, Ayuda, Campo, Cargando, Estado, Grupo, GRUPO_COLOR, useCarga, useEnvio } from '../components/ui'
 
 const CRITERIOS: Segmento[] = [
   { clave: 'B', etiqueta: 'B · sin registro válido', color: 'var(--series-1)' },
@@ -13,12 +15,29 @@ const pct = (v: number) => `${fmt.num(v * 100, 1)} %`
 
 export default function DSS() {
   const { puede } = useAuth()
-  const [tab, setTab] = useState(puede('dss.ejecutar') ? 'analizar' : 'guardados')
+  const [sp] = useSearchParams()
+  const [tab, setTab] = useState(sp.get('vista') ?? (puede('dss.ejecutar') ? 'analizar' : 'guardados'))
   return (
     <>
+      <span className="nivel"><Scale size={13} /> Nivel 3 · DSS</span>
       <h1>Soporte a decisiones (DSS)</h1>
       <p className="sub">¿Qué grupos conviene revisar primero para verificar la documentación sanitaria pendiente con la capacidad de horas disponible?</p>
-      <Alerta tipo="info">Priorización administrativa de revisión documental. No es riesgo clínico ni diagnóstico; «sin registro de vacunación» no significa «animal no vacunado». La decisión final la toma una persona responsable.</Alerta>
+      <Ayuda titulo="¿Cómo funciona esta herramienta? (explicación sencilla)">
+        <ol>
+          <li><strong>Usted define cuántas horas tiene</strong> el equipo técnico para revisar documentación (por ejemplo 8 h o 16 h).</li>
+          <li><strong>El sistema mira cada grupo</strong> y calcula tres cosas, todas entre 0 y 1:
+            <ul>
+              <li><strong>B</strong>: qué parte de las alpacas no tiene registro válido de la vacuna.</li>
+              <li><strong>Q</strong>: qué parte de los registros sanitarios está incompleta (sin lote, responsable o dosis).</li>
+              <li><strong>V</strong>: cuántos casos pendientes tiene el grupo comparado con el que más tiene.</li>
+            </ul></li>
+          <li><strong>Puntaje</strong> P = 0,5·B + 0,3·Q + 0,2·V (los pesos se pueden cambiar y quedan versionados). Más puntaje = conviene revisar antes.</li>
+          <li><strong>Plan factible</strong>: se toman los grupos de mayor puntaje mientras quepan en las horas disponibles.</li>
+          <li><strong>Sensibilidad</strong>: se mueven los pesos un poco para ver si el orden cambia. Si no cambia, la recomendación es robusta.</li>
+          <li><strong>Usted decide</strong> y escribe la justificación; el sistema solo recomienda.</li>
+          <li>Es una priorización de <strong>revisión documental</strong>, no de riesgo clínico: «sin registro de vacunación» no significa «animal no vacunado».</li>
+        </ol>
+      </Ayuda>
       <div className="tabs">
         {puede('dss.ejecutar') && <button className={tab === 'analizar' ? 'on' : ''} onClick={() => setTab('analizar')}>Analizar escenarios</button>}
         <button className={tab === 'guardados' ? 'on' : ''} onClick={() => setTab('guardados')}>Escenarios guardados</button>

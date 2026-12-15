@@ -1,0 +1,403 @@
+{
+  "generado": "2026-12-15 17:21",
+  "python": "3.13.18",
+  "casos_anexo_a": [
+    {
+      "codigo": "CP-01",
+      "modulo": "TPS · Alpacas",
+      "escenario": "Registrar una alpaca con código único y campos válidos",
+      "esperado": "Guarda y recupera la ficha",
+      "prueba": "test_cp01_registrar_alpaca_y_recuperar_ficha",
+      "resultado": "APROBADO",
+      "duracion_s": 0.142
+    },
+    {
+      "codigo": "CP-02",
+      "modulo": "TPS · Alpacas",
+      "escenario": "Crear otra alpaca con el mismo código",
+      "esperado": "Rechazo explícito por duplicidad (HTTP 409)",
+      "prueba": "test_cp02_rechaza_codigo_duplicado",
+      "resultado": "APROBADO",
+      "duracion_s": 0.113
+    },
+    {
+      "codigo": "CP-03",
+      "modulo": "TPS · Sanidad",
+      "escenario": "Registrar vacunación para un código inexistente",
+      "esperado": "Rechazo por integridad referencial (HTTP 422)",
+      "prueba": "test_cp03_vacunacion_codigo_inexistente",
+      "resultado": "APROBADO",
+      "duracion_s": 0.121
+    },
+    {
+      "codigo": "CP-04",
+      "modulo": "TPS · Producción",
+      "escenario": "Registrar esquila con cantidad negativa",
+      "esperado": "Mensaje de validación y no persistencia",
+      "prueba": "test_cp04_esquila_cantidad_negativa",
+      "resultado": "APROBADO",
+      "duracion_s": 0.105
+    },
+    {
+      "codigo": "CP-05",
+      "modulo": "TPS · Historial",
+      "escenario": "Consultar historial con eventos de varios módulos",
+      "esperado": "Visualización cronológica correcta",
+      "prueba": "test_cp05_historial_cronologico_multimodulo",
+      "resultado": "APROBADO",
+      "duracion_s": 0.108
+    },
+    {
+      "codigo": "CP-06",
+      "modulo": "MIS · Robustez",
+      "escenario": "Consultar KPI con denominador cero",
+      "esperado": "«No calculable», nunca 0 %",
+      "prueba": "test_cp06_kpi_denominador_cero_no_calculable",
+      "resultado": "APROBADO",
+      "duracion_s": 0.114
+    },
+    {
+      "codigo": "CP-07",
+      "modulo": "MIS · KPI",
+      "escenario": "Comparar KPI con cálculo manual en datos de control",
+      "esperado": "Cobertura 17/25 = 68 %; fibra 2,5 kg; natalidad 4/18",
+      "prueba": "test_cp07_kpis_coinciden_con_calculo_manual",
+      "resultado": "APROBADO",
+      "duracion_s": 0.158
+    },
+    {
+      "codigo": "CP-08",
+      "modulo": "Seguridad",
+      "escenario": "Modificar un evento técnico desde rol no autorizado",
+      "esperado": "HTTP 403 y registro «denegado» en auditoría",
+      "prueba": "test_cp08_rol_no_autorizado_no_modifica_evento_tecnico",
+      "resultado": "APROBADO",
+      "duracion_s": 0.362
+    },
+    {
+      "codigo": "CP-09",
+      "modulo": "MIS · Filtros",
+      "escenario": "Filtrar el tablero por periodo",
+      "esperado": "Recalcula y muestra el rango usado",
+      "prueba": "test_cp09_filtrar_tablero_por_periodo",
+      "resultado": "APROBADO",
+      "duracion_s": 0.124
+    },
+    {
+      "codigo": "CP-10",
+      "modulo": "MIS · Calidad",
+      "escenario": "Consultar registros incompletos",
+      "esperado": "Se señalan según la regla documentada (2/5 en grupo C)",
+      "prueba": "test_cp10_registros_incompletos_se_senalan",
+      "resultado": "APROBADO",
+      "duracion_s": 0.112
+    },
+    {
+      "codigo": "CP-11",
+      "modulo": "DSS · Modelo",
+      "escenario": "Calcular la priorización en un escenario conocido",
+      "esperado": "Ranking B > C > A y contribuciones iguales al cálculo manual",
+      "prueba": "test_cp11_priorizacion_coincide_con_calculo_manual",
+      "resultado": "APROBADO",
+      "duracion_s": 0.141
+    },
+    {
+      "codigo": "CP-12",
+      "modulo": "DSS · Pesos",
+      "escenario": "Modificar pesos manteniendo suma 100 %",
+      "esperado": "Crea versión nueva; rechaza suma inválida",
+      "prueba": "test_cp12_modificar_pesos_versiona_y_rechaza_suma_invalida",
+      "resultado": "APROBADO",
+      "duracion_s": 0.144
+    },
+    {
+      "codigo": "CP-13",
+      "modulo": "DSS · Capacidad",
+      "escenario": "Comparar dos capacidades de verificación",
+      "esperado": "5 h → plan B, A; 2 h → plan C; sin exceder capacidad",
+      "prueba": "test_cp13_dos_capacidades_respetan_restriccion",
+      "resultado": "APROBADO",
+      "duracion_s": 0.173
+    },
+    {
+      "codigo": "CP-14",
+      "modulo": "DSS · Gobernanza",
+      "escenario": "Guardar decisión con rol no autorizado",
+      "esperado": "HTTP 403 para directivo, técnico y productor; 3 registros denegados",
+      "prueba": "test_cp14_decision_con_rol_no_autorizado",
+      "resultado": "APROBADO",
+      "duracion_s": 0.512
+    },
+    {
+      "codigo": "CP-15",
+      "modulo": "DSS · Ética",
+      "escenario": "Guardar decisión con datos insuficientes",
+      "esperado": "Exige confirmar verificación; no infiere vacunación ni diagnóstico",
+      "prueba": "test_cp15_decision_con_datos_insuficientes_exige_verificacion",
+      "resultado": "APROBADO",
+      "duracion_s": 0.169
+    }
+  ],
+  "resumen": {
+    "cp_aprobados": 15,
+    "cp_total": 15,
+    "pruebas_aprobadas": 34,
+    "pruebas_total": 34
+  },
+  "todas_las_pruebas": {
+    "test_cp01_registrar_alpaca_y_recuperar_ficha": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.142,
+      "error": null
+    },
+    "test_cp02_rechaza_codigo_duplicado": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.113,
+      "error": null
+    },
+    "test_cp03_vacunacion_codigo_inexistente": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.121,
+      "error": null
+    },
+    "test_cp04_esquila_cantidad_negativa": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.105,
+      "error": null
+    },
+    "test_cp05_historial_cronologico_multimodulo": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.108,
+      "error": null
+    },
+    "test_cp06_kpi_denominador_cero_no_calculable": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.114,
+      "error": null
+    },
+    "test_cp07_kpis_coinciden_con_calculo_manual": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.158,
+      "error": null
+    },
+    "test_cp08_rol_no_autorizado_no_modifica_evento_tecnico": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.362,
+      "error": null
+    },
+    "test_cp09_filtrar_tablero_por_periodo": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.124,
+      "error": null
+    },
+    "test_cp10_registros_incompletos_se_senalan": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.112,
+      "error": null
+    },
+    "test_cp11_priorizacion_coincide_con_calculo_manual": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.141,
+      "error": null
+    },
+    "test_cp12_modificar_pesos_versiona_y_rechaza_suma_invalida": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.144,
+      "error": null
+    },
+    "test_cp13_dos_capacidades_respetan_restriccion": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.173,
+      "error": null
+    },
+    "test_cp14_decision_con_rol_no_autorizado": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.512,
+      "error": null
+    },
+    "test_cp15_decision_con_datos_insuficientes_exige_verificacion": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.169,
+      "error": null
+    },
+    "test_decision_guardada_con_usuario_fecha_y_version": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.252,
+      "error": null
+    },
+    "test_decision_que_excede_capacidad_rechazada": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.134,
+      "error": null
+    },
+    "test_sensibilidad_detecta_cambio_de_ranking": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.137,
+      "error": null
+    },
+    "test_motor_empates_y_sin_pendientes": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.0,
+      "error": null
+    },
+    "test_productor_solo_ve_su_hato": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.217,
+      "error": null
+    },
+    "test_productor_no_registra_vacunacion_pero_si_incidencia": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.122,
+      "error": null
+    },
+    "test_directivo_sin_edicion_operativa": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.101,
+      "error": null
+    },
+    "test_reglas_reproductivas": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.288,
+      "error": null
+    },
+    "test_esquila_convierte_unidades_y_detecta_duplicado": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.182,
+      "error": null
+    },
+    "test_cambio_de_codigo_controlado": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.222,
+      "error": null
+    },
+    "test_login_incorrecto_y_contrasena_con_hash": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.097,
+      "error": null
+    },
+    "test_respaldo_excluye_hashes": {
+      "archivo": "tests/test_casos_prueba.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.225,
+      "error": null
+    },
+    "test_cola_de_pendientes_y_completar_sin_sobrescribir": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.253,
+      "error": null
+    },
+    "test_productor_no_completa_registros": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.092,
+      "error": null
+    },
+    "test_mensajes_de_validacion_en_espanol": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.096,
+      "error": null
+    },
+    "test_inicio_adaptado_al_rol": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.471,
+      "error": null
+    },
+    "test_evolucion_mensual": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.118,
+      "error": null
+    },
+    "test_reiniciar_demo_exige_confirmacion_y_rol": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 2.537,
+      "error": null
+    },
+    "test_salud": {
+      "archivo": "tests/test_mejoras.py",
+      "resultado": "APROBADO",
+      "duracion_s": 0.003,
+      "error": null
+    }
+  },
+  "dss_control": [
+    {
+      "grupo": "B",
+      "B": 0.6,
+      "Q": 0.3333,
+      "V": 1.0,
+      "P": 0.6,
+      "contribuciones": {
+        "B": 0.3,
+        "Q": 0.1,
+        "V": 0.2
+      },
+      "esfuerzo_h": 4.0,
+      "posicion": 1,
+      "plan_5h": true,
+      "plan_2h": false
+    },
+    {
+      "grupo": "C",
+      "B": 0.0,
+      "Q": 0.6,
+      "V": 0.375,
+      "P": 0.255,
+      "contribuciones": {
+        "B": 0.0,
+        "Q": 0.18,
+        "V": 0.075
+      },
+      "esfuerzo_h": 1.5,
+      "posicion": 2,
+      "plan_5h": false,
+      "plan_2h": true
+    },
+    {
+      "grupo": "A",
+      "B": 0.2,
+      "Q": 0.0,
+      "V": 0.25,
+      "P": 0.15,
+      "contribuciones": {
+        "B": 0.1,
+        "Q": 0.0,
+        "V": 0.05
+      },
+      "esfuerzo_h": 1.0,
+      "posicion": 3,
+      "plan_5h": true,
+      "plan_2h": false
+    }
+  ]
+}

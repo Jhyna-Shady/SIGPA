@@ -103,6 +103,22 @@ class EventoSanitario(Base):
     def alpaca_codigo(self) -> str:
         return self.alpaca.codigo
 
+    @property
+    def alpaca_grupo(self) -> str:
+        return self.alpaca.grupo
+
+    @property
+    def campos_faltantes(self) -> list[str]:
+        """Reglas de completitud v1: lote y responsable; en vacunación, también producto y dosis."""
+        faltan = [c for c in ("lote", "responsable") if not getattr(self, c)]
+        if self.tipo == "vacunacion":
+            faltan += [c for c in ("producto", "dosis") if not getattr(self, c)]
+        return faltan
+
+    @property
+    def incompleto(self) -> bool:
+        return bool(self.campos_faltantes)
+
     __table_args__ = (
         CheckConstraint(
             "tipo IN ('vacunacion','desparasitacion','tratamiento','diagnostico','incidencia')",

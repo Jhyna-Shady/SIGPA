@@ -1,7 +1,9 @@
+import { Scissors } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { api, fmt, hoy } from '../api'
 import { useAuth } from '../auth'
+import AlpacaInput from '../components/AlpacaInput'
 import { Alerta, Campo, Cargando, useCarga, useEnvio } from '../components/ui'
 
 interface Esq { id: number; alpaca_id: number; alpaca_codigo: string; fecha_esquila: string; peso_vellon_kg: number; tipo_fibra: string; observacion: string | null; anulado: boolean }
@@ -24,19 +26,20 @@ export default function Produccion() {
   }
   return (
     <>
+      <span className="nivel"><Scissors size={13} /> Nivel 1 · TPS</span>
       <h1>Producción de fibra</h1>
       <p className="sub">Registro de esquilas. La cantidad se guarda en kg; g y lb se convierten automáticamente.</p>
       {puede('produccion.registrar') && (
         <form className="card" onSubmit={guardar}>
           <h2>Registrar esquila</h2>
-          <div className="fila">
-            <Campo label="Código de alpaca *"><input value={f.alpaca_codigo} onChange={(e) => set('alpaca_codigo', e.target.value.toUpperCase())} required /></Campo>
+          <div className="fila" style={{ alignItems: 'flex-start' }}>
+            <AlpacaInput label="Alpaca *" value={f.alpaca_codigo} onChange={(v) => set('alpaca_codigo', v)} required />
             <Campo label="Fecha *"><input type="date" max={hoy()} value={f.fecha_esquila} onChange={(e) => set('fecha_esquila', e.target.value)} required /></Campo>
             <Campo label="Cantidad *"><input type="number" step="0.01" value={f.cantidad} onChange={(e) => set('cantidad', e.target.value)} required style={{ width: 110 }} /></Campo>
             <Campo label="Unidad"><select value={f.unidad} onChange={(e) => set('unidad', e.target.value)}><option>kg</option><option>g</option><option>lb</option></select></Campo>
             <Campo label="Fibra"><select value={f.tipo_fibra} onChange={(e) => set('tipo_fibra', e.target.value)}><option value="bruta">Bruta</option><option value="limpia">Limpia</option></select></Campo>
             <Campo label="Observación"><input value={f.observacion} onChange={(e) => set('observacion', e.target.value)} /></Campo>
-            <button disabled={env.enviando}>Registrar</button>
+            <button disabled={env.enviando} style={{ marginTop: 22 }}>Registrar</button>
           </div>
           <Alerta>{env.error}</Alerta><Alerta tipo="ok">{env.ok}</Alerta>
         </form>

@@ -66,3 +66,25 @@ export const GRUPO_COLOR: Record<string, string> = { A: 'var(--series-1)', B: 'v
 export function Grupo({ g }: { g: string }) {
   return <span className="mono" style={{ whiteSpace: 'nowrap' }}><span className="swatch" style={{ background: GRUPO_COLOR[g] }} aria-hidden />Grupo {g}</span>
 }
+
+/** Ventana de diálogo accesible (Escape o clic fuera para cerrar). */
+export function Modal({ titulo, children, onCerrar }: { titulo: string; children: ReactNode; onCerrar: () => void }) {
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => e.key === 'Escape' && onCerrar()
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  }, [onCerrar])
+  return (
+    <div className="modal-fondo" onMouseDown={(e) => e.target === e.currentTarget && onCerrar()}>
+      <div className="modal" role="dialog" aria-modal="true" aria-label={titulo}>
+        <div className="fila entre"><h2 style={{ margin: 0 }}>{titulo}</h2><button className="link" onClick={onCerrar} aria-label="Cerrar">✕</button></div>
+        <div style={{ marginTop: 12 }}>{children}</div>
+      </div>
+    </div>
+  )
+}
+
+/** Texto de ayuda desplegable en lenguaje sencillo. */
+export function Ayuda({ titulo = '¿Qué significa esto?', children }: { titulo?: string; children: ReactNode }) {
+  return <details className="ayuda"><summary>{titulo}</summary><div>{children}</div></details>
+}

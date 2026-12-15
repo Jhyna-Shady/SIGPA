@@ -34,55 +34,57 @@ sigpa/
 ├── frontend/src/                  # Interfaz web (páginas por módulo)
 ├── datos/                         # Dataset sintético exportado en CSV (para Excel)
 ├── docs/esquema.sql               # DDL PostgreSQL (insumo para el DER)
-└── docker-compose.yml             # PostgreSQL para desarrollo
+├── Dockerfile, docker-compose.yml # Despliegue completo con un comando
+├── reset_demo.bat / reset_demo.sh # Regenerar datos de demostración
+└── .vscode/tasks.json             # Tareas «SIGPA: iniciar todo», pruebas, evidencia
 ```
 
 ## Instalación y ejecución
 
-### 1. Base de datos
+### Opción A · Todo con Docker (un solo comando)
 
-Con Docker:
+Requiere Docker Desktop. Levanta PostgreSQL, compila la interfaz, carga los datos de demostración (solo la primera vez) y sirve todo en un único puerto:
 
 ```bash
-docker compose up -d
+docker compose up --build
 ```
 
-O con un PostgreSQL local, crear el usuario `sigpa` (contraseña `sigpa`) y las bases `sigpa` y `sigpa_test`.
-La conexión se cambia con la variable `SIGPA_DATABASE_URL`, por ejemplo `postgresql+psycopg://usuario:clave@host:5432/sigpa`.
+Abrir http://localhost:8000. El PostgreSQL del contenedor se publica en el puerto **5433** para no chocar con un PostgreSQL instalado en la computadora.
 
-### 2. Backend
+### Opción B · Visual Studio Code (sin Docker)
+
+1. Crear en PostgreSQL local el usuario `sigpa` (clave `sigpa`) y las bases `sigpa` y `sigpa_test` (`docs/crear_bd_pruebas.sql`).
+2. Copiar `.env.example` a `.env` si se necesita otra conexión (`SIGPA_DATABASE_URL`).
+3. Preparar el backend una sola vez:
 
 ```bash
 cd backend
 python -m venv .venv
-source .venv/bin/activate        # En Windows: .venv\Scripts\activate
+.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 python -m scripts.generar_datos --reset --csv ../datos
-uvicorn app.main:app --reload --port 8000
 ```
 
-La documentación interactiva de la API queda en http://localhost:8000/docs
+4. Preparar el frontend una sola vez: `cd frontend` y `npm install`.
+5. En VS Code: **Terminal → Ejecutar tarea… → «SIGPA: iniciar todo»** (abre backend y frontend a la vez). También hay tareas para reiniciar datos, correr pruebas y generar evidencia.
 
-### 3. Frontend
+Manualmente: `uvicorn app.main:app --reload --port 8000` (en `backend`) y `npm run dev` (en `frontend`). Abrir http://localhost:5173. La API documentada está en http://localhost:8000/docs.
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+### Reiniciar los datos de demostración
 
-Abrir http://localhost:5173. Para la demostración también se puede compilar con `npm run build`: así el backend sirve la interfaz en http://localhost:8000.
+- Desde la interfaz: entrar como `sistemas` → Administración → **Respaldo y demo → Reiniciar datos de demostración** (pide escribir REINICIAR).
+- Desde la terminal: `reset_demo.bat` (Windows) o `./reset_demo.sh`.
 
 ### Cuentas de demostración
 
-Contraseña de todas: **`Sigpa2026!`**
+Contraseña de todas: **`Sigpa2026!`**. En la pantalla de ingreso hay botones para entrar con un clic con cada perfil.
 
 | Usuario | Rol | Puede |
 |---|---|---|
 | `admin` | Administrador | Ver todo el hato, reportes, ejecutar el DSS, configurar pesos, registrar decisiones, cambiar códigos |
-| `tecnico1`, `tecnico2` | Técnico veterinario | Registrar y anular eventos sanitarios, reproducción, esquila; ver reportes |
+| `tecnico1`, `tecnico2` | Técnico veterinario | Registrar, anular y **completar** eventos sanitarios (cola «Por completar»), reproducción, esquila; ver reportes |
 | `directivo` | Directivo | Ver reportes y resultados del DSS (sin edición operativa) |
-| `sistemas` | Responsable del sistema | Gestionar cuentas, ver auditoría, generar respaldos |
+| `sistemas` | Responsable del sistema | Gestionar cuentas, ver auditoría, generar respaldos, reiniciar la demo |
 | `productor01` … `productor24` | Productor | Solo su hato: registrar alpacas, incidencias, reproducción y esquilas |
 
 ## Pruebas
@@ -91,6 +93,8 @@ Contraseña de todas: **`Sigpa2026!`**
 cd backend
 pytest -v
 ```
+
+Para generar la evidencia del Anexo A (tabla CP-01…CP-15 con resultado esperado/obtenido): `python -m scripts.generar_evidencia` → `docs/evidencia_pruebas.md` y `.json`.
 
 Las pruebas usan la base `sigpa_test` (variable `SIGPA_TEST_DATABASE_URL`) y un **dataset de control** con resultados calculados a mano (ver `tests/conftest.py`).
 
@@ -113,6 +117,26 @@ Las pruebas usan la base `sigpa_test` (variable `SIGPA_TEST_DATABASE_URL`) y un 
 | CP-15 Decisión con datos insuficientes | `test_cp15_decision_con_datos_insuficientes_exige_verificacion` |
 
 Pruebas complementarias: empates del motor, sensibilidad, capacidad excedida, ámbito del productor, reglas reproductivas (300–380 días), conversión de unidades, cambio de código controlado, hash de contraseñas y respaldo.
+
+## Diseño de la interfaz
+
+Barra lateral oscura con íconos y el nivel de cada módulo (Nivel 1 · TPS, Nivel 2 · MIS, Nivel 3 · DSS), acento esmeralda, tipografía Inter y tarjetas redondeadas. La pantalla de **Inicio** muestra:
+
+- **Indicadores clave (KPI)** del 1 de enero a hoy, con medidor, fracción numerador/denominador, variación frente al mismo periodo del año anterior y qué significa cada uno (roles con acceso a reportes).
+- Avisos en lenguaje sencillo cuando un KPI no es calculable o la calidad del registro baja del 90 %.
+- **Puntos clave del sistema**: arquitectura TPS → MIS → DSS, fórmula del DSS, registros inmutables, acceso por rol y alcance académico.
+
+## Facilidad de uso por rol
+
+| Rol | Qué encuentra al entrar | Ayudas |
+|---|---|---|
+| Productor | «Mi hato», empadres sin diagnóstico, accesos a reportar incidencia, parto o esquila | Formulario de incidencia simplificado; solo ve sus alpacas |
+| Técnico | Contador de **registros por completar** y accesos de registro | Cola por grupo con botón «Completar» (exige sustento, nunca sobrescribe); el formulario conserva vacuna, dosis, lote y responsable para registrar campañas seguidas y avisa si el registro quedará incompleto |
+| Administrador | Indicadores, priorización y última decisión | Explicación en lenguaje sencillo del modelo DSS (B, Q, V, capacidad, sensibilidad) |
+| Directivo | Indicadores y decisiones tomadas | Solo consulta |
+| Responsable del sistema | Cuentas activas y accesos denegados en 24 h | Restablecer contraseñas y reiniciar la demo con confirmación escrita |
+
+En todos los formularios el código de alpaca se busca **mientras se escribe** (muestra sexo, raza y grupo, y filtra hembras/machos donde corresponde). Los errores de validación llegan en español («Cantidad: debe ser mayor que 0.»). Las anulaciones se hacen en una ventana que pide el motivo. En celular, el menú se abre con el botón «Menú». Reportes incluye la **actividad de registro por mes** de cada módulo, con vista de tabla.
 
 ## Modelo DSS
 

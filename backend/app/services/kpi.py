@@ -60,11 +60,7 @@ def ids_vacunados(db: Session, ids: set[int], vacuna: str, inicio: date, fin: da
 
 def es_registro_incompleto(ev: EventoSanitario) -> bool:
     """Regla de completitud de un evento sanitario (versión 1 de los controles)."""
-    if not ev.responsable or not ev.lote:
-        return True
-    if ev.tipo == "vacunacion" and (not ev.producto or not ev.dosis):
-        return True
-    return False
+    return ev.incompleto
 
 
 def _resultado(nombre, unidad, num, den, valor, universo, filtros, advertencias, formula):

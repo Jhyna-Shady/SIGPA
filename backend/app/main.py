@@ -5,14 +5,17 @@ Prototipo académico con datos sintéticos (Asociación Alpaquera Simulada de Pu
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import config
 from .database import Base, engine
-from .routers import admin, alpacas, auth, dss, eventos, reportes
+from .routers import admin, alpacas, auth, dss, eventos, inicio, reportes
+from .validacion import traducir_errores
 
 
 @asynccontextmanager
@@ -30,11 +33,23 @@ app = FastAPI(
 app.add_middleware(CORSMiddleware, allow_origins=config.CORS_ORIGENES, allow_credentials=True,
                    allow_methods=["*"], allow_headers=["*"])
 
-for r in (auth, alpacas, eventos, reportes, dss, admin):
+for r in (auth, inicio, alpacas, eventos, reportes, dss, admin):
     app.include_router(r.router)
 
 
+@app.exception_handler(RequestValidationError)
+async def errores_en_espanol(_req: Request, exc: RequestValidationError):
+    """Convierte los errores de validación en un mensaje claro en español para el usuario."""
+    return JSONResponse(status_code=422, content={"detail": traducir_errores(exc.errors()),
+                                                  "errores": jsonable_errors(exc.errors())})
+
+
+def jsonable_errors(errores):
+    return [{"campo": ".".join(str(x) for x in e.get("loc", [])[1:]), "tipo": e.get("type")} for e in errores]
+
+
 @app.get("/api/salud", tags=["Sistema"])
+@app.get("/api/health", include_in_schema=False)
 def salud():
     return {"estado": "ok", "sistema": "SIGPA", "version": app.version}
 

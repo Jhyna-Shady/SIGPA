@@ -39,6 +39,11 @@ class UsuarioActualizar(BaseModel):
     password: str | None = Field(default=None, min_length=8, max_length=72)
 
 
+class ReinicioDemo(BaseModel):
+    confirmar: Literal["REINICIAR"] = Field(description="Escriba REINICIAR para confirmar")
+    semilla: int = Field(default=2026, ge=1, le=999999)
+
+
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
@@ -138,6 +143,15 @@ class SanitarioCrear(BaseModel):
     fecha_evento: date
 
 
+class CompletarSanitario(BaseModel):
+    """Solo rellena campos vacíos; nunca sobrescribe un dato ya registrado."""
+    producto: str | None = Field(default=None, min_length=1, max_length=80)
+    dosis: str | None = Field(default=None, min_length=1, max_length=40)
+    lote: str | None = Field(default=None, min_length=1, max_length=40)
+    responsable: str | None = Field(default=None, min_length=1, max_length=120)
+    sustento: str = Field(min_length=5, max_length=200, description="Documento o motivo que respalda el dato")
+
+
 class Anulacion(BaseModel):
     motivo: str = Field(min_length=5, max_length=200)
 
@@ -146,6 +160,9 @@ class SanitarioOut(Orm):
     id: int
     alpaca_id: int
     alpaca_codigo: str
+    alpaca_grupo: str
+    incompleto: bool
+    campos_faltantes: list[str]
     tipo: str
     producto: str | None
     dosis: str | None

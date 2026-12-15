@@ -29,6 +29,13 @@ from sqlalchemy.orm import Session  # noqa: E402
 
 from app.database import Base, engine  # noqa: E402
 from app.main import app  # noqa: E402
+
+# Protección: las pruebas borran y recrean tablas; jamás deben tocar la base de trabajo.
+if "test" not in (engine.url.database or ""):
+    raise RuntimeError(
+        f"Las pruebas deben usar una base cuyo nombre contenga 'test' (se intentó usar '{engine.url.database}'). "
+        "Configure SIGPA_TEST_DATABASE_URL."
+    )
 from app.models import (  # noqa: E402
     Alpaca,
     ConfiguracionDSS,

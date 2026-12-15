@@ -76,17 +76,17 @@ def generar(db: Session, semilla: int) -> dict:
     for i in range(24):
         g = "ABC"[i // 8]
         p = Productor(codigo=f"P{i + 1:02d}", grupo=g,
-                      nombre=f"{NOMBRES[i]} {rng.choice(APELLIDOS)} {rng.choice(APELLIDOS)} (ficticio)")
+                      nombre=f"{NOMBRES[i]} {rng.choice(APELLIDOS)} {rng.choice(APELLIDOS)}")
         productores.append(p)
     db.add_all(productores)
     db.flush()
 
     h = hash_password(PASSWORD_DEMO)
-    cuentas = [("admin", "Administrador AASP (ficticio)", "administrador"),
-               ("tecnico1", "Ana Coila – técnica (ficticia)", "tecnico"),
-               ("tecnico2", "Rubén Mamani – técnico (ficticio)", "tecnico"),
-               ("directivo", "Presidencia AASP (ficticia)", "directivo"),
-               ("sistemas", "Responsable del sistema (ficticio)", "sistemas")]
+    cuentas = [("admin", "Administrador AASP", "administrador"),
+               ("tecnico1", "Ana Coila", "tecnico"),
+               ("tecnico2", "Rubén Mamani", "tecnico"),
+               ("directivo", "Presidencia AASP", "directivo"),
+               ("sistemas", "Responsable del sistema", "sistemas")]
     usuarios = [Usuario(username=u, nombre=n, rol=r, password_hash=h) for u, n, r in cuentas]
     usuarios += [Usuario(username=f"productor{p.codigo[1:]}", nombre=p.nombre, rol="productor", password_hash=h,
                          productor_id=p.id) for p in productores]
@@ -247,10 +247,19 @@ def exportar_csv(db: Session, carpeta: Path) -> None:
                 w.writerow([fila[c] for c in cols])
 
 
+def reiniciar(semilla: int = 2026) -> dict:
+    """Borra todas las tablas y regenera el dataset (usado por el botón «Reiniciar demo»)."""
+    Base.metadata.drop_all(engine)
+    Base.metadata.create_all(engine)
+    with Session(engine) as db:
+        return generar(db, semilla)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--semilla", type=int, default=2026)
     ap.add_argument("--reset", action="store_true", help="Borra y recrea todas las tablas")
+    ap.add_argument("--si-vacia", action="store_true", help="Genera datos solo si la base está vacía (Docker)")
     ap.add_argument("--csv", type=Path, help="Carpeta donde exportar el dataset en CSV")
     args = ap.parse_args()
     if args.reset:
@@ -258,6 +267,9 @@ def main():
     Base.metadata.create_all(engine)
     with Session(engine) as db:
         if db.query(Usuario).count():
+            if args.si_vacia:
+                print("La base ya tiene datos; no se regeneran.")
+                return
             raise SystemExit("La base ya tiene datos. Use --reset para regenerarla.")
         r = generar(db, args.semilla)
         if args.csv:

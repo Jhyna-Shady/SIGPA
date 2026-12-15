@@ -154,3 +154,42 @@ export function BarrasApiladas({ filas, segmentos, max = 1 }: {
     </div>
   )
 }
+
+/** Columnas de un solo color (conteos mensuales). Un único tono: la serie ya está nombrada en el título. */
+export function Columnas({ titulo, etiquetas, valores, alto = 130 }: { titulo: string; etiquetas: string[]; valores: number[]; alto?: number }) {
+  const [hover, setHover] = useState<number | null>(null)
+  const ancho = 300
+  const m = { t: 16, r: 6, b: 20, l: 6 }
+  const techo = Math.max(1, ...valores)
+  const paso = (ancho - m.l - m.r) / Math.max(1, valores.length)
+  const anchoBarra = Math.max(2, paso * 0.72)
+  const y = (v: number) => m.t + (1 - v / techo) * (alto - m.t - m.b)
+  const total = valores.reduce((a, b) => a + b, 0)
+  const iMax = valores.indexOf(Math.max(...valores))
+  const mesCorto = (e: string) => ['E', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'][Number(e.slice(5, 7)) - 1] ?? e
+  const mesLargo = (e: string) => new Date(e + '-15').toLocaleDateString('es-PE', { month: 'long', year: 'numeric' })
+  return (
+    <div className="chart-wrap">
+      <h3>{titulo} <span className="muted small">· {fmt.num(total, 0)} en el periodo</span></h3>
+      <svg viewBox={`0 0 ${ancho} ${alto}`} width="100%" role="img" aria-label={`${titulo}: registros por mes`} onMouseLeave={() => setHover(null)}>
+        <line x1={m.l} x2={ancho - m.r} y1={alto - m.b} y2={alto - m.b} stroke="var(--grid)" />
+        {valores.map((v, i) => {
+          const x = m.l + i * paso + (paso - anchoBarra) / 2
+          return (
+            <g key={etiquetas[i]} onMouseEnter={() => setHover(i)}>
+              <rect x={m.l + i * paso} y={m.t} width={paso} height={alto - m.t - m.b} fill="transparent" />
+              <rect x={x} y={y(v)} width={anchoBarra} height={alto - m.b - y(v)} rx={2} fill="var(--acento)" opacity={hover === null || hover === i ? 1 : 0.45} />
+              {(i === iMax && v > 0 && hover === null) && <text x={x + anchoBarra / 2} y={y(v) - 4} textAnchor="middle" fontSize="10" fill="var(--text-primary)">{v}</text>}
+              {valores.length <= 24 && <text x={x + anchoBarra / 2} y={alto - 6} textAnchor="middle" fontSize="9" fill="var(--text-secondary)">{mesCorto(etiquetas[i])}</text>}
+            </g>
+          )
+        })}
+        {hover !== null && (
+          <text x={Math.min(ancho - 90, Math.max(m.l, m.l + hover * paso))} y={11} fontSize="11" fill="var(--text-primary)" fontWeight={600}>
+            {mesLargo(etiquetas[hover])}: {valores[hover]}
+          </text>
+        )}
+      </svg>
+    </div>
+  )
+}

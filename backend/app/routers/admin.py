@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 
 from ..database import Base, get_db
 from ..models import Auditoria, Productor, Usuario
-from ..schemas import UsuarioActualizar, UsuarioCrear, UsuarioOut
+from ..schemas import ReinicioDemo, UsuarioActualizar, UsuarioCrear, UsuarioOut
 from ..security import auditar, hash_password, requiere
 
 router = APIRouter(prefix="/api/admin", tags=["Administración"])
@@ -93,3 +93,19 @@ def respaldo(db: Session = Depends(get_db), u: Usuario = Depends(requiere("respa
         datos[tabla.name] = filas
     auditar(db, u, "respaldo.generar", detalle={t: len(f) for t, f in datos.items()}, commit=True)
     return jsonable_encoder({"generado": datetime.now(), "sistema": "SIGPA", "fecha": date.today(), "tablas": datos})
+
+
+@router.post("/reiniciar-demo")
+def reiniciar_demo(datos: ReinicioDemo, db: Session = Depends(get_db),
+                   u: Usuario = Depends(requiere("demo.reiniciar"))):
+    """Restaura la base al dataset sintético de la semilla indicada (antes de una sustentación)."""
+    from scripts.generar_datos import reiniciar
+
+    username = u.username
+    db.rollback()
+    db.close()  # libera la conexión para poder borrar las tablas
+    resumen = reiniciar(datos.semilla)
+    nuevo = db.scalar(select(Usuario).where(Usuario.username == username))
+    auditar(db, nuevo, "demo.reiniciar", detalle=resumen, commit=True)
+    return {"mensaje": f"Datos de demostración restaurados (semilla {datos.semilla}). Vuelva a iniciar sesión.",
+            "resumen": resumen}
